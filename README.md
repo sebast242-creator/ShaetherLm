@@ -70,13 +70,14 @@ The optional **Strata + Gyro-S kit** downloads and prepares the engine and model
 
 **Mood Pulse** animates a mandala behind the glass porthole in response to the tone the assistant expresses. While the assistant is idle, click the glass to switch between the mandala and the **HAL** visual mode.
 
-| Mood Pulse | HAL |
-| --- | --- |
-| [![Mood Pulse mandala showing a playful expression](images/moodpulse%20wonder%20joy---%20playfull.png)](images/moodpulse%20wonder%20joy---%20playfull.png) | [![HAL-style red light in the Mood Pulse porthole](images/moodpulse%20mode%20HAL.png)](images/moodpulse%20mode%20HAL.png) |
-
-| Attentive and tender | Thinking |
-| --- | --- |
-| [![Mood Pulse mandala expressing joy, tenderness, and attentiveness](images/mood%20pulse%20-%20joie%20tendresse%20attentive.png)](images/mood%20pulse%20-%20joie%20tendresse%20attentive.png) | [![Mood Pulse mandala while the assistant is thinking](images/moodpulse%20thinking2.png)](images/moodpulse%20thinking2.png) |
+<table>
+  <tr>
+    <td align="center"><a href="images/moodpulse%20wonder%20joy---%20playfull.png"><img src="images/moodpulse%20wonder%20joy---%20playfull.png" width="135" alt="Mood Pulse mandala showing a playful expression"></a><br>Playful</td>
+    <td align="center"><a href="images/moodpulse%20mode%20HAL.png"><img src="images/moodpulse%20mode%20HAL.png" width="135" alt="HAL-style red light in the Mood Pulse porthole"></a><br>HAL</td>
+    <td align="center"><a href="images/mood%20pulse%20-%20joie%20tendresse%20attentive.png"><img src="images/mood%20pulse%20-%20joie%20tendresse%20attentive.png" width="135" alt="Mood Pulse mandala expressing joy, tenderness, and attentiveness"></a><br>Attentive</td>
+    <td align="center"><a href="images/moodpulse%20thinking2.png"><img src="images/moodpulse%20thinking2.png" width="135" alt="Mood Pulse mandala while the assistant is thinking"></a><br>Thinking</td>
+  </tr>
+</table>
 
 **RPG mode** turns the assistant into a game master. Create a character, roll dice, and return to a saved game. The included French-language adventure, **Les Trois Coups de la montagne**, is available when you first open RPG mode. You can also import other adventures as ZIP files.
 
