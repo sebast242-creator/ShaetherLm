@@ -83,6 +83,20 @@ The optional **Strata + Gyro-S kit** downloads and prepares the engine and model
 
 [![RPG adventure picker with parchment styling, adventure list, and a saved game](images/RPG%20CHOSE%20A%20ADVENTURE.png)](images/RPG%20CHOSE%20A%20ADVENTURE.png)
 
+### Free tabletop adventures to adapt
+
+These sites offer free scenarios and game materials. To use one in ShaetherLm, prepare a ZIP containing `joueur.md`, `histoire.md`, `regles.md`, and `carnet.md`. Add any reference PDFs to the same ZIP, then choose **RPG → Import adventure…**. See the [user guides](#user-guides) for the pack format.
+
+**Français**
+
+- [Astrenor — Téléchargements gratuits](https://astrenor.com/fr/telechargements.html) — *L’Académie des aventuriers* pour une initiation, ou *Sur la piste de l’artefact* pour une campagne en quatre parties. Règles et personnages prétirés disponibles sur la même page.
+- [Le Tombeau de la Fée Mégissière](https://balthazar-rebel.itch.io/tomb-of-the-fey-fellmonger-fr) — Un court donjon pour Cairn, avec une carte, des créatures et des rencontres à négocier.
+
+**English**
+
+- [Trouble in Twin Lakes](https://cairnrpg.com/adventures/first-party/cas-1/) — Investigate a string of disappearances in this Cairn Second Edition adventure.
+- [The Haunting — Call of Cthulhu Quick-Start](https://www.chaosium.com/cthulhu-quickstart/) — A classic haunted-house investigation with starter rules and ready-to-play investigators.
+
 ## Quick start
 
 1. Download **ShaetherLm.exe** from [GitHub Releases](https://github.com/sebast242-creator/ShaetherLm/releases/latest), or use the [Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS).
