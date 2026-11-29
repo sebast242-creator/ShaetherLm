@@ -21,7 +21,7 @@ Change the engine or model from **Settings**. Checkpoints let you carry the usef
 
 The Strata reference setup runs the **Gyro-S quantization of Qwen3.8-Flash-Next 125B MoE** on an **RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD**. The model runs across those resources. Available context and generation speed depend on your hardware and settings.
 
-The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Get the kits](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [Strata kit files](ShaetherLm_Strata_Kit/) · [BeeLlama setup instructions](ShaetherLm_BeeLlama_Kit/README_EN.md)
+The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Get the kits](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [Strata + Gyro-S kit](https://github.com/sebast242-creator/ShaetherLm/tree/main/ShaetherLm_Strata_Kit) · [BeeLlama + Qwen3.8-27B kit](https://github.com/sebast242-creator/ShaetherLm/tree/main/ShaetherLm_BeeLlama_Kit)
 
 <details>
 <summary>See the Strata setup and monitor</summary>
