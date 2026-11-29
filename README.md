@@ -74,6 +74,10 @@ The optional **Strata + Gyro-S kit** downloads and prepares the engine and model
 | --- | --- |
 | [![Mood Pulse mandala showing a playful expression](images/moodpulse%20wonder%20joy---%20playfull.png)](images/moodpulse%20wonder%20joy---%20playfull.png) | [![HAL-style red light in the Mood Pulse porthole](images/moodpulse%20mode%20HAL.png)](images/moodpulse%20mode%20HAL.png) |
 
+| Attentive and tender | Thinking |
+| --- | --- |
+| [![Mood Pulse mandala expressing joy, tenderness, and attentiveness](images/mood%20pulse%20-%20joie%20tendresse%20attentive.png)](images/mood%20pulse%20-%20joie%20tendresse%20attentive.png) | [![Mood Pulse mandala while the assistant is thinking](images/moodpulse%20thinking2.png)](images/moodpulse%20thinking2.png) |
+
 **RPG mode** turns the assistant into a game master. Create a character, roll dice, and return to a saved game. The included French-language adventure, **Les Trois Coups de la montagne**, is available when you first open RPG mode. You can also import other adventures as ZIP files.
 
 [![RPG adventure picker with parchment styling, adventure list, and a saved game](images/RPG%20CHOSE%20A%20ADVENTURE.png)](images/RPG%20CHOSE%20A%20ADVENTURE.png)
