@@ -15,7 +15,7 @@
 
 ## Optional local model kits
 
-The **Strata + Gyro-S** kit helps you set up **Qwen3.8-Flash-Next 125B MoE**. The reference configuration uses an RTX 5070 Ti with **16 GB of VRAM**, **32 GB of RAM**, and an SSD. The **BeeLlama + Qwen3.8-27B** kit provides another local setup. Each archive in **Assets** comes with a SHA-256 file for download verification. [Strata setup](https://github.com/sebast242-creator/ShaetherLm/tree/main/ShaetherLm_Strata_Kit) · [BeeLlama setup](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_BeeLlama_Kit/README_EN.md)
+The **Strata + Gyro-S** kit helps you set up **Qwen3.8-Flash-Next 125B MoE**. The reference configuration uses an RTX 5070 Ti with **16 GB of VRAM**, **32 GB of RAM**, and an SSD. The **BeeLlama + Qwen3.8-27B** kit provides another local setup. Each archive in **Assets** comes with a SHA-256 file for download verification. Both ZIP files include setup instructions and an `INSTALL.cmd` launcher.
 
 [Project README](https://github.com/sebast242-creator/ShaetherLm#readme) · [Interface screenshots](https://github.com/sebast242-creator/ShaetherLm/tree/main/images) · [Privacy policy](https://github.com/sebast242-creator/ShaetherLm/blob/main/privacy.md)
 
