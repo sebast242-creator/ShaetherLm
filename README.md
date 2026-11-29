@@ -1,6 +1,6 @@
 # ShaetherLm
 
-**A free, multilingual AI workspace for Windows.** Chat with a model running on your PC, give an agent a task in your project folder, and pick up where you left off later. ShaetherLm brings together documents, web research, voice, tools, and memory in one desktop application.
+**A free, multilingual AI workspace for Windows.** Work, create, play... with a model running on your PC, give an agent a task in your project folder, and pick up where you left off later. ShaetherLm brings together documents, web research, voice, tools, and memory in one desktop application.
 
 **[Download the portable Windows app](https://github.com/sebast242-creator/ShaetherLm/releases/latest)** · **[Get it from Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Quick start](#quick-start) · [User guides](#user-guides)
 
