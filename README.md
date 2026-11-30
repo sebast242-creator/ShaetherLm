@@ -13,15 +13,20 @@
 | **Strata** | Run compatible models locally and let Strata manage experts across VRAM, system RAM, and SSD. |
 | **Ollama** | Use locally installed models or access Ollama Cloud with the appropriate account. |
 | **BeeLlama** | Run a compatible local GGUF model with a configurable context window. |
+| **Qwen Loop** | Run Qwen3.8 with a Looped Qwen adapter on Windows through NInfer. |
 | **OpenAI, Anthropic, and compatible APIs** | Connect to a hosted model. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
 
 Change the engine or model from **Settings**. Checkpoints let you carry the useful context of a project into a later session. Model availability and tool support depend on the engine and model you choose.
+
+### Qwen Loop on Windows
+
+Run **Qwen3.8-27B IQ4_XS** with the Looped Qwen adapter through **NInfer**. In a ShaetherLm build with Qwen Loop support, open **Settings → Connection → Qwen Loop** and choose the prepared server folder. The reference setup uses **80K context, 14K maximum response, 3 passes and XHigh reasoning** on an RTX 5070 Ti with **16 GB of VRAM**. The model and engine are separate downloads. [Qwen Loop installation and downloads](https://huggingface.co/sebast242/Qwen3.8-27B-i1-IQ4_XS-LOOP)
 
 ### Run a large model locally
 
 The Strata reference setup runs the **Gyro-S quantization of Qwen3.8-Flash-Next 125B MoE** on an **RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD**. The model runs across those resources. Available context and generation speed depend on your hardware and settings.
 
-The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Download both Windows kits from GitHub Releases](https://github.com/sebast242-creator/ShaetherLm/releases/latest)
+The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Strata and BeeLlama kits in the v1.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3#assets)
 
 <details>
 <summary>See the Strata setup and monitor</summary>
