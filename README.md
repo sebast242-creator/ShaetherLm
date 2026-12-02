@@ -6,11 +6,17 @@
 
 [![ShaetherLm desktop showing the chat, agent controls, Mood Pulse, and conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
 
+## What's new in 1.4
+
+- Open **Session library** in the sidebar to switch between saved chat sessions or start a new conversation.
+- Choose one, two, or three passes with **Loop passes** in Strata when you select a Looped profile.
+- Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
+
 ## Choose where your model runs
 
 | Engine or service | Use it to |
 | --- | --- |
-| **Strata** | Run compatible models locally and let Strata manage experts across VRAM, system RAM, and SSD. |
+| **Strata** | Run compatible models locally across VRAM, system RAM, and SSD. Add the Strata Looped kit to try the Looped adapter with Gyro-S 125B. |
 | **Ollama** | Use locally installed models or access Ollama Cloud with the appropriate account. |
 | **BeeLlama** | Run a compatible local GGUF model with a configurable context window. |
 | **Qwen Loop** | Run Qwen3.8 with a Looped Qwen adapter on Windows through NInfer. |
@@ -20,13 +26,13 @@ Change the engine or model from **Settings**. Checkpoints let you carry the usef
 
 ### Qwen Loop on Windows
 
-Run **Qwen3.8-27B IQ4_XS** with the Looped Qwen adapter through **NInfer**. In a ShaetherLm build with Qwen Loop support, open **Settings → Connection → Qwen Loop** and choose the prepared server folder. The reference setup uses **80K context, 14K maximum response, 3 passes and XHigh reasoning** on an RTX 5070 Ti with **16 GB of VRAM**. The model and engine are separate downloads. [Qwen Loop installation and downloads](https://huggingface.co/sebast242/Qwen3.8-27B-i1-IQ4_XS-LOOP)
+Run **Qwen3.8-27B IQ4_XS** with the Looped Qwen adapter through **NInfer**. Open **Settings → Connection → Qwen Loop** and choose the prepared server folder. The reference setup uses **80K context, 14K maximum response, 3 passes and XHigh reasoning** on an RTX 5070 Ti with **16 GB of VRAM**. The model and engine are separate downloads. [Qwen Loop installation and downloads](https://huggingface.co/sebast242/Qwen3.8-27B-i1-IQ4_XS-LOOP)
 
 ### Run a large model locally
 
 The Strata reference setup runs the **Gyro-S quantization of Qwen3.8-Flash-Next 125B MoE** on an **RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD**. The model runs across those resources. Available context and generation speed depend on your hardware and settings.
 
-The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Strata and BeeLlama kits in the v1.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3#assets)
+The optional **Strata + Gyro-S kit** downloads and prepares the engine and model. Point ShaetherLm to the prepared folder, click **Start Strata** in **Settings → Connection**, and wait for the ready indicator. A **BeeLlama + Qwen3.8-27B kit** is also available. [Strata and BeeLlama kits in the v1.4 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.4#assets)
 
 <details>
 <summary>See the Strata setup and monitor</summary>
@@ -38,6 +44,16 @@ The optional **Strata + Gyro-S kit** downloads and prepares the engine and model
 [Model settings](images/settings%20model.png) · [Engine diagnostics](images/engine%20diag.png)
 
 </details>
+
+### Strata Looped · Qwen3.8-Flash-Next 125B Gyro-S
+
+The optional **Strata Looped kit** reuses your existing Gyro-S weights. It installs a Windows build of the Strata fork and downloads the Looped adapter and the required NVIDIA libraries. [Download the Strata Looped kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Looped_Kit_v1.0.zip) · [Looped adapter by alesha-pro](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next)
+
+1. Install the **Strata + Gyro-S** base kit first if you need it. Extract the Looped kit and run **INSTALL.cmd**, then select your existing Gyro-S folder. [Download the Gyro-S base kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Kit_v1.3_0.2.23.zip)
+2. In **Settings → Connection → Strata**, choose the new Looped folder. In the **Model** tab, start with **16K context** and **2K maximum response tokens**.
+3. Choose **1** to run with the loop disabled, **2** for the kit default, or **3** to try another pass. A change applies the next time Strata starts.
+
+The Windows kit targets NVIDIA GPUs with CUDA compute capability **12.0**. It was tested on an **RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD**.
 
 ## Give your assistant something to do
 
@@ -61,7 +77,7 @@ The optional **Strata + Gyro-S kit** downloads and prepares the engine and model
 
 ## Pick up where you left off
 
-**Checkpoints** capture the state of your work so you can select the session you want to resume at startup. Start a fresh chat whenever you need one. When a conversation fills the model’s context, manual or automatic **context cleaning** can summarize earlier exchanges for the next stage.
+**Session library** lets you open a saved chat or start a new conversation from the sidebar. **Checkpoints** capture the state of your work so you can select the session you want to resume at startup. When a conversation fills the model’s context, manual or automatic **context cleaning** can summarize earlier exchanges for the next stage.
 
 **Long-term memory** is optional and managed separately. Review proposed memories against their sources, edit or remove entries, and pin important details for later conversations. Your files, saved sessions, and memories are organized in the Workspace you select.
 
