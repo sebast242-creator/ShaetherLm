@@ -16,7 +16,7 @@
 
 | Engine or service | Use it to |
 | --- | --- |
-| **Strata** | Run compatible models locally across VRAM, system RAM, and SSD. Add the Strata Looped kit to try the Looped adapter with Gyro-S 125B. |
+| **Strata/LOOP** | Run compatible models locally across VRAM, system RAM, and SSD. Add the Strata Looped kit to try the Looped adapter with Gyro-S 125B. |
 | **Ollama** | Use locally installed models or access Ollama Cloud with the appropriate account. |
 | **BeeLlama** | Run a compatible local GGUF model with a configurable context window. |
 | **Qwen Loop** | Run Qwen3.8 with a Looped Qwen adapter on Windows through NInfer. |
