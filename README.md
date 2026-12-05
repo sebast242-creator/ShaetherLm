@@ -16,13 +16,19 @@ Both kits were tested on a **GeForce RTX 5070 Ti with 16 GB of VRAM, 32 GB of sy
 1. On 64-bit Windows, use an NVIDIA driver compatible with CUDA 13. Extract the ZIP to a writable folder on your SSD.
 2. Run **`INSTALL.cmd`**. The installer downloads Strata and the model files, verifies their SHA-256 checksums, and writes the server profile. If the transfer is interrupted, run it again in the same folder. If you already have both original GGUF shards for your chosen quantization, run the installer with `-GGUFDirectory` and the path to those files.
 
-## Start Strata
+## Start Strata — choose one method
 
-### Let ShaetherLm manage the server
+**A. [Start inside ShaetherLm](#a-start-inside-shaetherlm)** — use **Settings → Connection → Strata**. ShaetherLm starts and manages the server.
+
+**OR**
+
+**B. [Start from the kit](#b-start-from-the-kit)** — run **`START-OPTIONS.cmd`**. Then use **Strata Chat**, **ShaetherLm → Compatible API**, or another compatible client.
+
+### A. Start inside ShaetherLm
 
 In **Settings → Connection → Strata**, select the installed kit folder and its profile, `qwen4-iq4-xs-loop.json` or `qwen4-q5.json`, then click **Start Strata**. Set the context and response limit in ShaetherLm’s **Model** tab. [ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm)
 
-### Start the server manually
+### B. Start from the kit
 
 Run **`START-OPTIONS.cmd`** to choose the context window, response and thinking budgets, RAM and VRAM reserves, and drafting mode before launch. The **IQ4_XS Loop** kit offers **1 pass** for standard inference or **2 or 3 passes** for Loop. **Q5_K_XL** runs in standard mode. To use the kit's original profile, run **`START.cmd`**.
 
