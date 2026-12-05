@@ -24,6 +24,9 @@ Both kits were tested on a **GeForce RTX 5070 Ti with 16 GB of VRAM, 32 GB of sy
 
 **B. [Start from the kit](#b-start-from-the-kit)** — run **`START-OPTIONS.cmd`**. Then use **Strata Chat**, **ShaetherLm → Compatible API**, or another compatible client.
 
+- **IQ4_XS Loop API** `http://127.0.0.1:8185/v1`
+- **Q5_K_XL API** `http://127.0.0.1:8186/v1`
+
 ### A. Start inside ShaetherLm
 
 In **Settings → Connection → Strata**, select the installed kit folder and its profile, `qwen4-iq4-xs-loop.json` or `qwen4-q5.json`, then click **Start Strata**. Set the context and response limit in ShaetherLm’s **Model** tab. [ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm)
