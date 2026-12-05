@@ -3,7 +3,7 @@
 ## What's new in 1.4
 
 - **Session library.** Start a new conversation or switch between saved chat sessions from the sidebar.
-- **Strata Looped.** Run Qwen4 35B Q5 or the Looped IQ4 and choose one, two, or three passes in Settings.
+- **Strata on Windows.** Run Qwen4 35B with the IQ4_XS kit at three Loop passes or the Q5_K_XL kit in standard mode.
 - **Consistent controls.** Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
 
 ## Download and start
@@ -34,30 +34,27 @@
 
 To play one in ShaetherLm, prepare a ZIP with `joueur.md`, `histoire.md`, `regles.md`, and `carnet.md`. Add any reference PDFs to the same ZIP, then choose **RPG → Import adventure…**.
 
-## Optional local models and kits
+## Qwen4 35B on Windows with Strata
 
-### New in 1.4 · Strata Looped with Qwen4 35b
-Qwen4 35B on Windows with Strata
+Two optional kits set up Qwen4-35B-A3B for local use. Extract the kit, run **INSTALL.cmd**, then select its folder and generated profile in **Settings → Connection → Strata**. The installer can reuse GGUF files you already downloaded.
 
-Two optional kits set up Qwen4-35B-A3B for local use. Extract the kit, run INSTALL.cmd, then select its folder and generated profile in Settings → Connection → Strata. The installer can reuse GGUF files you already downloaded.
+Both configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD, with a **119K context window**.
 
-Both configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD, with a 119K context window.
-
-IQ4_XS Loop · 3 passes
+### IQ4_XS Loop · 3 passes
 
 Strata loaded the Loop adapter at three passes. In one completed request, it processed a 57,022-token prompt and generated 1,387 tokens at 65.7 tok/s.
 
-Download the Windows kit · SHA‑256
+[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256)
 
-Q5_K_XL · Standard mode
+![Strata console running Qwen4 35B IQ4_XS Loop](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4-35B-A3B-IQ4_XS_Strata%20LOOPED%20.png)
+
+### Q5_K_XL · Standard mode
 
 The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across several requests in the reference session.
 
-Download the Windows kit · SHA‑256
+[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256)
 
-
-
- The reference configuration uses an RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD. The **BeeLlama + Qwen3.8-27B** kit provides another local setup. Both kits and their SHA-256 files are available under **Assets** on the [v1.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3).
+![Strata console running Qwen4 35B Q5_K_XL](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4-35B-A3B_Q5_K_XL_Strata%20.png)
 
 [Project README](https://github.com/sebast242-creator/ShaetherLm#readme) · [Interface screenshots](https://github.com/sebast242-creator/ShaetherLm/tree/main/images) · [Privacy policy](https://github.com/sebast242-creator/ShaetherLm/blob/main/privacy.md)
 
