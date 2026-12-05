@@ -3,7 +3,7 @@
 ## What's new in 1.4
 
 - **Session library.** Start a new conversation or switch between saved chat sessions from the sidebar.
-- **Strata Looped.** Run Qwen3.8-Flash-Next 125B Gyro-S with the Looped adapter and choose one, two, or three passes in Settings.
+- **Strata Looped.** Run Qwen4 35B Q5 or the Looped IQ4 and choose one, two, or three passes in Settings.
 - **Consistent controls.** Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
 
 ## Download and start
