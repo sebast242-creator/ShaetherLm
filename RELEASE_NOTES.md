@@ -36,23 +36,28 @@ To play one in ShaetherLm, prepare a ZIP with `joueur.md`, `histoire.md`, `regle
 
 ## Optional local models and kits
 
-### New in 1.4 · Strata Looped with Qwen3.8-Flash-Next 125B Gyro-S
+### New in 1.4 · Strata Looped with Qwen4 35b
+Qwen4 35B on Windows with Strata
 
-Download **ShaetherLm_Strata_Looped_Kit_v1.0.zip** from **Assets**. Run **INSTALL.cmd**, select your existing Gyro-S folder, then select the new Looped folder in **Settings → Connection → Strata**. The kit reuses your Gyro-S weights and downloads the adapter and the required NVIDIA libraries. [Strata + Gyro-S base kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.3/ShaetherLm_Strata_Kit_v1.3_0.2.23.zip) · [Looped adapter by alesha-pro](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next)
+Two optional kits set up Qwen4-35B-A3B for local use. Extract the kit, run INSTALL.cmd, then select its folder and generated profile in Settings → Connection → Strata. The installer can reuse GGUF files you already downloaded.
 
-For a first run, set **Context** to **16K** and **Max response tokens** to **2K** in the **Model** tab. In **Connection**, choose **1** to disable the loop, **2** for the kit default, or **3** to try another pass. The setting applies the next time Strata starts.
+Both configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD, with a 119K context window.
 
-The Windows kit targets NVIDIA GPUs with CUDA compute capability **12.0**. It was tested on an **RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD**.
+IQ4_XS Loop · 3 passes
 
-### Qwen Loop · Qwen3.8-27B IQ4_XS
+Strata loaded the Loop adapter at three passes. In one completed request, it processed a 57,022-token prompt and generated 1,387 tokens at 65.7 tok/s.
 
-**Qwen3.8-27B-i1-IQ4_XS-LOOP** combines a Qwen3.8-27B IQ4_XS conversion for NInfer with the Looped Qwen adapter. The Windows reference setup was tested on an **RTX 5070 Ti with 16 GB of VRAM**, using **80K context, a 14K response budget, 3 passes, and XHigh reasoning**. Observed average generation speed was **30+ tok/s** on the test setup.
+Download the Windows kit · SHA‑256
 
-In **Settings → Connection → Qwen Loop**, select the prepared NInfer server folder. [Qwen Loop model and Windows setup on Hugging Face](https://huggingface.co/sebast242/Qwen3.8-27B-i1-IQ4_XS-LOOP)
+Q5_K_XL · Standard mode
 
-### Strata and BeeLlama
+The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across several requests in the reference session.
 
-The **Strata + Gyro-S** kit helps you set up **Qwen3.8-Flash-Next 125B MoE**. The reference configuration uses an RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD. The **BeeLlama + Qwen3.8-27B** kit provides another local setup. Both kits and their SHA-256 files are available under **Assets** on the [v1.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3).
+Download the Windows kit · SHA‑256
+
+
+
+ The reference configuration uses an RTX 5070 Ti with 16 GB of VRAM, 32 GB of RAM, and an SSD. The **BeeLlama + Qwen3.8-27B** kit provides another local setup. Both kits and their SHA-256 files are available under **Assets** on the [v1.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3).
 
 [Project README](https://github.com/sebast242-creator/ShaetherLm#readme) · [Interface screenshots](https://github.com/sebast242-creator/ShaetherLm/tree/main/images) · [Privacy policy](https://github.com/sebast242-creator/ShaetherLm/blob/main/privacy.md)
 
