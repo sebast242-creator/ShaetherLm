@@ -16,7 +16,6 @@ Enable **Mood Pulse** and click the glass while the assistant is idle to cycle t
 
 ## What's new in 1.4
 
-- Open **Session library** in the sidebar to switch between saved chat sessions or start a new conversation.
 - Run Qwen4 35B locally with Strata. The Windows kits include [IQ4_XS at three Loop passes and Q5_K_XL in standard mode](#qwen4-35b-on-windows-with-strata).
 - Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
 
