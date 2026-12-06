@@ -71,6 +71,8 @@ The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across s
 
 </details>
 
+- **More room in context for long agent tasks.** ShaetherLm saves large tool outputs in your workspace and keeps concise excerpts in the model’s context. The agent can read the full output again when it needs the details.
+
 ## Pick up where you left off
 
 **Session library** lets you open a saved chat or start a new conversation from the sidebar. **Checkpoints** capture the state of your work so you can select the session you want to resume at startup. When a conversation fills the model’s context, manual or automatic **context cleaning** can summarize earlier exchanges for the next stage.
