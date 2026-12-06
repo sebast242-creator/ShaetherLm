@@ -6,6 +6,14 @@
 
 [![ShaetherLm desktop showing the chat, agent controls, Mood Pulse, and conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
 
+## What's new in 1.4.1
+
+**Meet Vision, the third Mood Pulse mode.** Aether’s portrait comes to life in the glass porthole. A halo ripples and stars orbit around her as she blinks, tilts her head, and moves her lips with voice playback. Watch surprise turn into a quick wink or joy show up in her eyes. Expressions appear briefly and can return during longer spoken replies.
+
+Enable **Mood Pulse** and click the glass while the assistant is idle to cycle through **Mandala → HAL → Vision**. [See the three modes](#mood-pulse-and-rpg)
+
+[![ShaetherLm workspace with Vision mode active in the Mood Pulse porthole](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
+
 ## What's new in 1.4
 
 - Open **Session library** in the sidebar to switch between saved chat sessions or start a new conversation.
@@ -78,12 +86,13 @@ The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across s
 
 ## Mood Pulse and RPG
 
-**Mood Pulse** animates a mandala behind the glass porthole in response to the tone the assistant expresses. While the assistant is idle, click the glass to switch between the mandala and the **HAL** visual mode.
+**Mood Pulse** responds to the tone the assistant expresses. While the assistant is idle, click the glass porthole to cycle through **Mandala** (animated patterns), **HAL** (the red lens and its voice lines), and **Vision** (an expressive portrait with an animated halo).
 
 <table>
   <tr>
     <td align="center"><a href="images/moodpulse%20wonder%20joy---%20playfull.png"><img src="images/moodpulse%20wonder%20joy---%20playfull.png" width="135" alt="Mood Pulse mandala showing a playful expression"></a><br>Playful</td>
     <td align="center"><a href="images/moodpulse%20mode%20HAL.png"><img src="images/moodpulse%20mode%20HAL.png" width="135" alt="HAL-style red light in the Mood Pulse porthole"></a><br>HAL</td>
+    <td align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="135" alt="Aether’s animated portrait in the Vision mode of Mood Pulse"></a><br>Vision</td>
     <td align="center"><a href="images/mood%20pulse%20-%20joie%20tendresse%20attentive.png"><img src="images/mood%20pulse%20-%20joie%20tendresse%20attentive.png" width="135" alt="Mood Pulse mandala expressing joy, tenderness, and attentiveness"></a><br>Attentive</td>
     <td align="center"><a href="images/moodpulse%20thinking2.png"><img src="images/moodpulse%20thinking2.png" width="135" alt="Mood Pulse mandala while the assistant is thinking"></a><br>Thinking</td>
   </tr>
