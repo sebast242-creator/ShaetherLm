@@ -6,18 +6,17 @@
 
 [![ShaetherLm desktop showing the chat, agent controls, Mood Pulse, and conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
 
-## What's new in 1.4.1
+What's new in 1.4 and 1.4.1
 
-**Meet Vision, the third Mood Pulse mode.** Aether’s portrait comes to life in the glass porthole. A halo ripples and stars orbit around her as she blinks, tilts her head, and moves her lips with voice playback. Watch surprise turn into a quick wink or joy show up in her eyes. Expressions appear briefly and can return during longer spoken replies.
+    Vision joins Mood Pulse. Aether’s animated portrait blinks, tilts her head, and moves her lips in time with voice playback. Stars orbit a shifting halo, while brief expressions come and go during longer spoken replies. A moment of surprise can end with a quick wink. Enable Mood Pulse and click the glass porthole while the assistant is idle to cycle through Mandala → HAL → Vision.
 
-Enable **Mood Pulse** and click the glass while the assistant is idle to cycle through **Mandala → HAL → Vision**. [See the three modes](#mood-pulse-and-rpg)
+    Qwen4 35B with Strata 0.2.28 on Windows. Choose IQ4_XS Loop or Q5_K_XL in standard mode. Both kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, Keep requested response budget is enabled by default for new Strata profiles.
+
+    Gunmetal button for memory window, redone
+. [See the three modes](#mood-pulse-and-rpg)
 
 [![ShaetherLm workspace with Vision mode active in the Mood Pulse porthole](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
 
-## What's new in 1.4
-
-- Run Qwen4 35B locally with Strata. The Windows kits include [IQ4_XS at three Loop passes and Q5_K_XL in standard mode](#qwen4-35b-on-windows-with-strata).
-- Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
 
 ## Choose where your model runs
 
