@@ -1,20 +1,18 @@
-**ShaetherLm 1.4.1** is a free, multilingual AI workspace for Windows. Work with a model running on your PC, give an agent a task in your project folder, and pick up where you left off from a saved session.
+**ShaetherLm 1.4.2** is a free, multilingual AI workspace for Windows. Work with a model running on your PC, give an agent a task in your project folder, and pick up where you left off from a saved session.
 
-## What's new in 1.4.1
+## What's new
 
-- **Vision joins Mood Pulse.** Aether’s animated portrait blinks, tilts her head, and moves her lips with voice playback. Stars orbit a shifting halo, and expressions appear briefly during spoken replies. A moment of surprise can end with a quick wink.
-- **Pause is available from Listen.** You can pause playback even with **Follow** off.
-- **Strata keeps the requested response budget by default** for new profiles.
+- **New visual chat**
+
+- **Vision joins Mood Pulse**. Aether’s animated portrait blinks, tilts her head, and moves her lips in time with voice playback. Stars orbit a shifting halo, while brief expressions come and go during longer spoken replies. A moment of surprise can end with a quick wink. Enable Mood Pulse and click the glass porthole while the assistant is idle to cycle through Mandala → HAL → Vision.
+
+- **Qwen4 35B with Strata 0.2.28 on Windows.** Choose IQ4_XS Loop or Q5_K_XL in standard mode. Both kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, Keep requested response budget is enabled by default for new Strata profiles.
+
 
 Enable **Mood Pulse** and click the glass porthole while the assistant is idle to cycle through **Mandala → HAL → Vision**.
 
 [![ShaetherLm workspace with Vision active in Mood Pulse](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
 
-## What's new in 1.4
-
-- **Session library.** Start a new conversation or switch between saved chat sessions from the sidebar.
-- **Strata on Windows.** Run Qwen4 35B with the IQ4_XS kit at three Loop passes or the Q5_K_XL kit in standard mode.
-- **Consistent controls.** Follow and Pause use the same dark steel finish as the toolbar. Continue and Settings use the same finish on the startup screen.
 
 ## Download and start
 
