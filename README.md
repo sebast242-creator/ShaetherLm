@@ -10,7 +10,7 @@
 
 - **Vision joins Mood Pulse.** Aether’s animated portrait blinks, tilts her head, and moves her lips in time with voice playback. Stars orbit a shifting halo, while brief expressions come and go during longer spoken replies. A moment of surprise can end with a quick wink. Enable **Mood Pulse** and click the glass porthole while the assistant is idle to cycle through **Mandala → HAL → Vision**
 
-- **Qwen4 35B with Strata 0.2.28 on Windows.** Choose **IQ4_XS Loop** or **IQ4_XS ABLITERATED Loop**  **Q5_K_XL** in standard mode. Both kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, **Keep requested response budget** is enabled by default for new Strata profiles.
+- **Qwen4 35B with Strata 0.2.29 on Windows.** Choose **IQ4_XS Loop** or **IQ4_XS ABLITERATED Loop** or **Q5_K_XL** in standard mode. Both kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, **Keep requested response budget** is enabled by default for new Strata profiles.
   
 [![ShaetherLm workspace with Vision mode active in the Mood Pulse porthole](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
 
