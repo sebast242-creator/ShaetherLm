@@ -35,7 +35,7 @@ Both configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of s
 
 Strata loaded the Loop adapter at three passes. In one completed request, it processed a 57,022-token prompt and generated 1,387 tokens at 65.7 tok/s.
 
-[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256)
+[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256)
 
 ![Strata console running Qwen4 35B IQ4_XS Loop](images/Qwen4-35B-A3B-IQ4_XS_Strata%20LOOPED%20.png)
 
@@ -43,7 +43,7 @@ Strata loaded the Loop adapter at three passes. In one completed request, it pro
 
 The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across several requests in the reference session.
 
-[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256)
+[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA‑256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256)
 
 ![Strata console running Qwen4 35B Q5_K_XL](images/Qwen4-35B-A3B_Q5_K_XL_Strata%20.png)
 
