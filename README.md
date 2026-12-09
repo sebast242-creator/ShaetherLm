@@ -6,7 +6,7 @@
 
 [![ShaetherLm desktop showing the chat, agent controls, Mood Pulse, and conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
 
-## What's new in 1.4 and 1.4.1
+## What's new 
 
 - **Vision joins Mood Pulse.** Aether’s animated portrait blinks, tilts her head, and moves her lips in time with voice playback. Stars orbit a shifting halo, while brief expressions come and go during longer spoken replies. A moment of surprise can end with a quick wink. Enable **Mood Pulse** and click the glass porthole while the assistant is idle to cycle through **Mandala → HAL → Vision**
 
