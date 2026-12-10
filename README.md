@@ -6,14 +6,14 @@
 
 [![ShaetherLm desktop showing the chat, agent controls, Mood Pulse, and conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
 
-## What's new 
+## What's new in 1.4.3
 
-- **Vision joins Mood Pulse.** Aether’s animated portrait blinks, tilts her head, and moves her lips in time with voice playback. Stars orbit a shifting halo, while brief expressions come and go during longer spoken replies. A moment of surprise can end with a quick wink. Enable **Mood Pulse** and click the glass porthole while the assistant is idle to cycle through **Mandala → HAL → Vision**
+- **Refined chat layout.** Rounded message capsules with cyan accents for Aether and amber accents for you.
+- **Clearer text formatting.** Stronger bold and corrected bold-italic rendering, with softer white text.
+- **Removable attachments.** Review and remove documents, images, and WAV files before sending.
+- **Easier server selection.** The Strata folder picker opens one level above the previously selected server.
 
-- **Qwen4 35B with Strata 0.2.29 on Windows.** Choose **IQ4_XS Loop** or **IQ4_XS ABLITERATED Loop** or **Q5_K_XL** in standard mode. Both kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, **Keep requested response budget** is enabled by default for new Strata profiles.
-  
 [![ShaetherLm workspace with Vision mode active in the Mood Pulse porthole](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
-
 
 ## Choose where your model runs
 
@@ -27,9 +27,17 @@ Change the engine or model from **Settings**. Checkpoints let you carry the usef
 
 ## Qwen4 35B on Windows with Strata
 
-Two optional kits set up Qwen4-35B-A3B for local use. Extract the kit, run **INSTALL.cmd**, then select its folder and generated profile in **Settings → Connection → Strata**. The installer can reuse GGUF files you already downloaded.
+Choose **IQ4_XS Loop**, **IQ4_XS Abliterated Loop**, or **Q5_K_XL** in standard mode. Extract the chosen Windows kit, run **INSTALL.cmd**, then select its folder and generated profile in **Settings → Connection → Strata**. The installer can reuse GGUF files you already downloaded.
 
-Both configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD, with a **119K context window**.
+The kits include a launcher for choosing context, token budgets, and memory settings before the server starts. In ShaetherLm, **Keep requested response budget** is enabled by default for new Strata profiles.
+
+The IQ4_XS Loop and Q5_K_XL reference configurations were tested on an RTX 5070 Ti with 16 GB of VRAM, 32 GB of system RAM, and an SSD, with a **119K context window**.
+
+### IQ4_XS Abliterated Loop · 3 passes
+
+The SC117 abliterated UD-IQ4_XS variant uses **Strata 0.2.29**, the Loop adapter, and MTP drafting. See the [model page](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA) for its configuration and setup instructions.
+
+[Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha)
 
 ### IQ4_XS Loop · 3 passes
 
@@ -84,6 +92,8 @@ The Q5 kit runs in standard mode. Generation ranged from 56 to 82 tok/s across s
 ## Mood Pulse and RPG
 
 **Mood Pulse** responds to the tone the assistant expresses. While the assistant is idle, click the glass porthole to cycle through **Mandala** (animated patterns), **HAL** (the red lens and its voice lines), and **Vision** (an expressive portrait with an animated halo).
+
+In **Vision**, Aether’s portrait blinks, tilts her head, and moves her lips with voice playback. Stars orbit a shifting halo, and brief expressions can return during longer spoken replies.
 
 <table>
   <tr>
