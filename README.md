@@ -83,6 +83,8 @@ With reasoning disabled, the Loop kits use a single pass. Standard Loop and Q5 u
 
 Large tool outputs are saved in the Workspace while concise excerpts stay in the model’s context. The agent can return to the full output when needed.
 
+[Read the full ShaetherLm feature overview (EN / FR)](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
+
 <details>
 <summary><strong>See Agent at work and explore the settings</strong></summary>
 
