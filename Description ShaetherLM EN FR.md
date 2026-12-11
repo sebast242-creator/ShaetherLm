@@ -8,9 +8,11 @@
 
 ShaetherLm is a free, multilingual AI workspace for Windows. Run a model on your PC or connect to a cloud service. Analyze documents, delegate multi-step tasks, or play a solo tabletop RPG.
 
-**[Download ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest#download-shaetherlm-for-windows)**
+**[Download ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
 
 Choose a project folder, ask the agent to compare two PDFs and save a summary, then reopen the saved session when you’re ready to continue.
+
+Early users report hundreds of hours of use in total, including multi-hour sessions without encountering bugs.
 
 ### AI engines
 
@@ -52,9 +54,11 @@ Choose a project folder, ask the agent to compare two PDFs and save a summary, t
 
 ShaetherLm est un espace de travail IA gratuit et multilingue pour Windows. Faites tourner un modèle sur votre PC ou connectez un service cloud. Analysez des documents, confiez des tâches en plusieurs étapes à un agent ou jouez à un jeu de rôle sur table en solo.
 
-**[Télécharger ShaetherLm pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest#download-shaetherlm-for-windows)**
+**[Télécharger ShaetherLm pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
 
 Choisissez un dossier de projet, demandez à l’agent de comparer deux PDF et d’enregistrer un compte rendu, puis rouvrez la session quand vous voulez reprendre le travail.
+
+D’après les premiers retours, plusieurs personnes totalisent des centaines d’heures d’utilisation, dont des sessions de plusieurs heures sans bug signalé.
 
 ### Moteurs IA
 
