@@ -62,6 +62,8 @@ Use **64-bit Windows**, an NVIDIA driver compatible with **CUDA 13**, and an SSD
 
 In **Settings → Connection → Strata**, select the installed kit folder and its generated profile, then click **Start Strata**. Alternatively, use **`START-OPTIONS.cmd`** to configure context, token budgets, memory reserves and available Loop options before launch. Use **`START.cmd`** for the original profile. Use one launch method per server at a time.
 
+[See the Strata connection settings](https://huggingface.co/spaces/sebast242/ShaetherLm/blob/main/settings%20connection%20start%20strata.png)
+
 With reasoning disabled, the Loop kits use a single pass. Standard Loop and Q5 use **Strata Terminal 0.2.28 / CUDA engine 0.1.74**; Abliterated Loop uses **Strata 0.2.29 / CUDA engine 0.1.77**, with MTP drafting enabled.
 
 **Keep requested response budget** is enabled by default for new Strata profiles in ShaetherLm. If the requested budget exceeds the remaining context, the request can be rejected; disabling it lets the budget be shortened to fit.
