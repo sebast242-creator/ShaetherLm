@@ -15,9 +15,9 @@ Chat with a local or cloud model, give an agent a task, and pick up where you le
 ## What’s new in 1.4.3
 
 - **A clearer conversation.** Rounded message capsules with cyan accents for Aether and amber accents for you.
-- **Refined text formatting.** Stronger bold and corrected bold-italic rendering, with softer white text.
+- **Easier reading.** Softer gray-blue text, more subtle bold and bold italic, and clear, clickable links.
 - **Attachments you control.** Review and remove documents, images and WAV audio before sending.
-- **Easier Strata selection.** The server folder picker opens one level above the previously selected folder.
+- **Cleaner tables and math.** Short table columns stay readable alongside longer descriptions. Math renders in the chat and in table cells.
 
 ## Get started
 
