@@ -4,19 +4,28 @@
 
 ## English
 
-**ShaetherLm — Work, create, and play with AI on Windows**
+**ShaetherLm 1.5.0 — Work, create, and play with AI on Windows**
 
 ShaetherLm is a free, multilingual AI workspace for Windows. Run a model on your PC or connect to a cloud service. Analyze documents, delegate multi-step tasks, or play a solo tabletop RPG.
 
-**[Download ShaetherLm for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
+**[Download ShaetherLm 1.5.0 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
 
-Choose a project folder, ask the agent to compare two PDFs and save a summary, then reopen the saved session when you’re ready to continue.
+Ask the agent to compare two PDFs. From the same reply, explore a short executive summary in one branch and a detailed comparison in another. Reopen either conversation later in **Sessions**.
 
 Early users report hundreds of hours of use in total, including multi-hour sessions without encountering bugs.
+
+### What’s new in 1.5.0
+
+- **Conversation branches** — Right-click your message or a completed reply and choose **Create branch here**. In **Sessions**, give branches and sub-branches names and colors, or use **From** to return to the parent conversation.
+- **File shortcuts** — Right-click a local link and choose **Show in File Explorer**. To keep only the agent’s reply visible, turn off **Tools** in **Display**.
+- **Scientific calculator** — The agent can use 29 functions to calculate distances, convert angles, or find the slope of a pyramid from its height and base.
+
+**Branches share the same Workspace files and optional long-term memory.** Returning to an earlier conversation leaves file edits in place.
 
 ### AI engines
 
 - ⚙️ **Switch between AI engines** — Run models locally with Strata, Ollama, or BeeLlama. Use Ollama’s cloud models or connect OpenAI, Anthropic, and other compatible APIs with your own key. Switch engines from within the app.
+- **Qwen4 on Windows** — The optional [IQ4_XS Abliterated Loop kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest) installs **Strata 0.2.31** with Control **0.1.80** and the CUDA 13 engine **0.1.79**. Download the app and kit separately. The kit includes the Loop adapter and downloads the model weights during setup.
 
 ### Agent, tools, and documents
 
@@ -34,14 +43,14 @@ Early users report hundreds of hours of use in total, including multi-hour sessi
 
 ### Memory and automation
 
-- 🧠 **Context and long-term memory** — Trim the active context manually or automatically. Enable and manage long-term memory separately.
+- 🧠 **Context and long-term memory** — Clean up context manually or automatically. Cleanup skips inherited messages when saving memories, even in sub-branches. Optional long-term memory filters routine confirmations and reuses matching preferences. In **Ask** mode, it starts unchecked for a new profile and remembers your choice.
 - 💾 **Saved sessions and checkpoints** — Reopen a conversation or resume work from a saved checkpoint.
 - 📎 **Large tool results** — A short excerpt stays in the model’s context. The full result is saved in the Workspace so the agent can read it again when needed.
 - 🔌 **n8n automation** — Connect an optional n8n instance so the agent can trigger workflows you authorize.
 
 ### Mood Pulse and role-playing
 
-- 🎭 **Mood Pulse** — Choose **Mandala**, **HAL**, or **Vision**. In Vision, the portrait blinks, moves its lips with the voice, and shows brief expressions as the assistant speaks.
+- 🎭 **Mood Pulse** — Click the glass while the assistant is idle to cycle through **Mandala → HAL → Vision** with animated transitions. In Vision, Aether shifts her gaze as she thinks, smiles, winks and moves her lips in time with speech. **Read aloud from here** can replay the expression saved with a reply.
 - 🎲 **Solo tabletop RPG** — The AI acts as game master. Start the included adventure, resume a saved game, or import your own scenario.
 
 *ShaetherLm © Sébast242 · Built for Windows with Python and Tkinter*
@@ -50,19 +59,28 @@ Early users report hundreds of hours of use in total, including multi-hour sessi
 
 ## Français
 
-**ShaetherLm — Travaillez, créez et jouez avec l’IA sur Windows**
+**ShaetherLm 1.5.0 — Travaillez, créez et jouez avec l’IA sur Windows**
 
 ShaetherLm est un espace de travail IA gratuit et multilingue pour Windows. Faites tourner un modèle sur votre PC ou connectez un service cloud. Analysez des documents, confiez des tâches en plusieurs étapes à un agent ou jouez à un jeu de rôle sur table en solo.
 
-**[Télécharger ShaetherLm pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
+**[Télécharger ShaetherLm 1.5.0 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
 
-Choisissez un dossier de projet, demandez à l’agent de comparer deux PDF et d’enregistrer un compte rendu, puis rouvrez la session quand vous voulez reprendre le travail.
+Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez une synthèse en quelques lignes dans une branche et une comparaison détaillée dans une autre. Retrouvez les deux conversations dans **Sessions**.
 
 D’après les premiers retours, plusieurs personnes totalisent des centaines d’heures d’utilisation, dont des sessions de plusieurs heures sans bug signalé.
+
+### Nouveautés de la version 1.5.0
+
+- **Branches de conversation** — Faites un clic droit sur votre message ou sur une réponse terminée, puis choisissez **Create branch here**. Dans **Sessions**, donnez un nom et une couleur aux branches et sous-branches. Le bouton **From** vous ramène à la conversation parente.
+- **Accès aux fichiers** — Faites un clic droit sur un lien local et choisissez **Show in File Explorer**. Pour ne voir que la réponse de l’agent, décochez **Tools** dans **Display**.
+- **Calculatrice scientifique** — L’agent dispose de 29 fonctions pour calculer des distances, convertir des angles ou déterminer la pente d’une pyramide à partir de sa hauteur et du côté de sa base.
+
+**Les branches partagent les fichiers du Workspace et la mémoire à long terme si elle est activée.** Revenir à une conversation antérieure conserve les modifications apportées aux fichiers.
 
 ### Moteurs IA
 
 - ⚙️ **Moteurs interchangeables** — Faites tourner vos modèles en local avec Strata, Ollama ou BeeLlama. Utilisez les modèles cloud d’Ollama ou connectez OpenAI, Anthropic et d’autres API compatibles avec votre clé. Changez de moteur depuis l’application.
+- **Qwen4 sous Windows** — Le [kit facultatif IQ4_XS Abliterated Loop v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest) installe **Strata 0.2.31** avec Control **0.1.80** et le moteur CUDA 13 **0.1.79**. L’application et le kit se téléchargent séparément. Le kit inclut l’adaptateur Loop et télécharge les poids du modèle pendant l’installation.
 
 ### Agent, outils et documents
 
@@ -80,14 +98,14 @@ D’après les premiers retours, plusieurs personnes totalisent des centaines d�
 
 ### Mémoire et automatisation
 
-- 🧠 **Contexte et mémoire à long terme** — Allégez le contexte manuellement ou automatiquement. Activez et gérez la mémoire à long terme séparément.
+- 🧠 **Contexte et mémoire à long terme** — Nettoyez le contexte manuellement ou automatiquement. Le nettoyage évite de mémoriser à nouveau les messages hérités, même dans une sous-branche. La mémoire à long terme filtre les confirmations de routine et regroupe les préférences similaires. En mode **Ask**, elle est décochée pour un nouveau profil. L’application retient ensuite votre choix.
 - 💾 **Sessions sauvegardées et checkpoints** — Rouvrez une conversation ou reprenez un travail à partir d’un point de contrôle.
 - 📎 **Résultats d’outils volumineux** — Un extrait reste dans le contexte du modèle. Le résultat complet est enregistré dans le Workspace et l’agent peut le relire au besoin.
 - 🔌 **Automatisation avec n8n** — Connectez une instance n8n pour que l’agent puisse déclencher les workflows que vous autorisez.
 
 ### Mood Pulse et jeu de rôle
 
-- 🎭 **Mood Pulse** — Choisissez **Mandala**, **HAL** ou **Vision**. En mode Vision, le portrait cligne des yeux, bouge les lèvres au rythme de la voix et affiche de brèves expressions pendant que l’assistant parle.
+- 🎭 **Mood Pulse** — Au repos, cliquez sur le hublot pour passer de **Mandala** à **HAL**, puis à **Vision** avec des transitions animées. En mode Vision, Aether déplace son regard lorsqu’elle réfléchit, sourit, fait des clins d’œil et synchronise ses lèvres avec la voix. **Read aloud from here** reprend aussi l’expression associée à la réponse lorsqu’elle est disponible.
 - 🎲 **Jeu de rôle sur table en solo** — L’IA mène la partie. Lancez l’aventure incluse, reprenez une partie sauvegardée ou importez votre propre scénario.
 
 *ShaetherLm © Sébast242 · Application Windows développée en Python/Tkinter*
