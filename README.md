@@ -45,12 +45,12 @@ Model availability and tool support depend on your chosen backend and model. Onl
 The kits are optional and separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.5.0.exe). Choose one kit, extract it to an SSD and run **`INSTALL.cmd`**. The installer prepares Strata, downloads the weights and creates a connection profile. It can reuse compatible original GGUF files.
 
 > [!NOTE]
-> **Abliterated Loop v1.0 now installs [Strata 0.2.31](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)** with Control **0.1.80** and the CUDA 13 engine **0.1.79**. The ZIP includes the Loop adapter. A fresh installation downloads about 32 GB of model weights plus the Strata components.
+> **Abliterated Loop v1.0 now installs [Strata 0.2.31](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)** with Control **0.1.82** and the CUDA 13 engine **0.1.81**. The ZIP includes the Loop adapter. A fresh installation downloads about 32 GB of model weights plus the Strata components.
 
 | Kit v1.0 | Configuration | Download |
 | --- | --- | --- |
 | **IQ4_XS Loop · Standard** | Standard weights with three-pass reasoning | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
-| **IQ4_XS Loop · Abliterated** | Strata **0.2.31** · SC117 weights with three-pass reasoning | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) |
+| **IQ4_XS Loop · Abliterated** | Strata **0.2.32** · SC117 weights with three-pass reasoning | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) |
 | **Q5_K_XL · Standard mode** | Higher-bit quantization without Loop | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
 
 **Reference PC** · RTX 5070 Ti · **16 GB VRAM · 32 GB RAM · SSD**. The Abliterated Loop kit defaults to **119K** (121,856 tokens). The sessions below used **133K**. Capacity and speed depend on the kit, hardware and settings.
