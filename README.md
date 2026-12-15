@@ -40,7 +40,7 @@ Chat with a local or cloud model, give an agent a task, and pick up where you le
 
 Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
 
-## Qwen4 35B · Three Windows kits for Strata
+## Qwen4 35B · Three Windows kits 
 
 The kits are optional and separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.5.0.exe). Choose one kit, extract it to an SSD and run **`INSTALL.cmd`**. The installer prepares Strata, downloads the weights and creates a connection profile. It can reuse compatible original GGUF files.
 
