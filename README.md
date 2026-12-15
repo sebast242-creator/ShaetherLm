@@ -45,7 +45,7 @@ Model availability and tool support depend on your chosen backend and model. Onl
 The kits are optional and separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.5.0.exe). Choose one kit, extract it to an SSD and run **`INSTALL.cmd`**. The installer prepares Strata, downloads the weights and creates a connection profile. It can reuse compatible original GGUF files.
 
 > [!NOTE]
-> **Abliterated Loop v1.0 now installs [Strata 0.2.31](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)** with Control **0.1.82** and the CUDA 13 engine **0.1.81**. The ZIP includes the Loop adapter. A fresh installation downloads about 32 GB of model weights plus the Strata components.
+> **Abliterated Loop v1.0 now installs [Strata 0.2.32](https://github.com/Niko1221/Strata/releases/tag/v0.2.32)** with Control **0.1.82** and the CUDA 13 engine **0.1.81**. The ZIP includes the Loop adapter. A fresh installation downloads about 32 GB of model weights plus the Strata components.
 
 | Kit v1.0 | Configuration | Download |
 | --- | --- | --- |
