@@ -34,53 +34,27 @@ Chat with a local or cloud model, give an agent a task, and pick up where you le
 
 | Engine or service | What it offers |
 | --- | --- |
-| **Strata** | Local inference using GPU memory, system RAM and SSD, with ready-to-use Qwen4 Windows kits below. |
+| **Strata** | Local inference using GPU memory, system RAM and SSD, with an optional [Qwen4 Abliterated Loop kit](#optional-windows-kit--qwen4-35b-abliterated-loop). |
 | **Ollama / BeeLlama** | Connect to a local model server. Ollama also provides cloud models with the appropriate account. |
 | **OpenAI / Anthropic / compatible APIs** | Connect to a hosted model or compatible endpoint. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
 
 Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
 
-## Qwen4 35B · Three Windows kits 
+## Optional Windows kit · Qwen4 35B Abliterated Loop
 
-The kits are optional and separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.5.0.exe). Choose one kit, extract it to an SSD and run **`INSTALL.cmd`**. The installer prepares Strata, downloads the weights and creates a connection profile. It can reuse compatible original GGUF files.
+This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.33**](https://github.com/Niko1221/Strata/releases/tag/v0.2.33), **Control 0.1.83** and the **q4-lite CUDA 13 engine 0.1.83**. The included Loop adapter uses three passes (T=3) with reasoning on and one pass (T=1) with reasoning off.
 
-> [!NOTE]
-> **Abliterated Loop v1.0 now installs [Strata 0.2.32](https://github.com/Niko1221/Strata/releases/tag/v0.2.32)** with Control **0.1.82** and the CUDA 13 engine **0.1.81**. The ZIP includes the Loop adapter. A fresh installation downloads about 32 GB of model weights plus the Strata components.
+**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
-| Kit v1.0 | Configuration | Download |
-| --- | --- | --- |
-| **IQ4_XS Loop · Standard** | Standard weights with three-pass reasoning | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
-| **IQ4_XS Loop · Abliterated** | Strata **0.2.32** · SC117 weights with three-pass reasoning | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) |
-| **Q5_K_XL · Standard mode** | Higher-bit quantization without Loop | [Windows ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
+<a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
-**Reference PC** · RTX 5070 Ti · **16 GB VRAM · 32 GB RAM · SSD**. The Abliterated Loop kit defaults to **119K** (121,856 tokens). The sessions below used **133K**. Capacity and speed depend on the kit, hardware and settings.
+### Install and launch
 
-### IQ4_XS Loop · Standard and Abliterated
+1. Extract the ZIP to an SSD and run `INSTALL.cmd`. You need **64-bit Windows**, a **CUDA 13-compatible NVIDIA driver** and about **65 GB** free for a fresh install. The installer downloads about **32 GB** of model weights or reuses the original GGUF shards with `-GGUFDirectory`.
+2. In ShaetherLm, open **Settings → Connection → Strata**, select the installed kit folder and its generated JSON profile, then click **Start Strata**. Alternatively, run `START.cmd` from the kit folder. Use one launch method at a time.
 
-[![Qwen4 IQ4_XS Loop standard on the left and SC117 Abliterated Loop on the right, shown in separate local sessions](images/Qwen4-IQ4-XS-Loop-Standard-vs-Abliterated.png)](images/Qwen4-IQ4-XS-Loop-Standard-vs-Abliterated.png)
-
-The left panel shows standard IQ4_XS Loop. The right shows SC117’s Abliterated variant, which modifies the weights to reduce refusals. Both used three passes with a 133K context window. The maintainer observed around 60 tokens per second in local use. These separate sessions illustrate performance on the reference PC.
-
-<details>
-<summary><strong>Setup, runtime versions and the Q5 reference screenshot</strong></summary>
-
-Use **64-bit Windows**, an NVIDIA driver compatible with **CUDA 13**, and an SSD. Allow about **60 GB** of free SSD space for IQ4_XS Loop, **65 GB** for Abliterated Loop or **80 GB** for Q5_K_XL installation. The kits download the model weights separately.
-
-**From ShaetherLm**, open **Settings → Connection → Strata**, select the installed kit folder and its generated profile, then click **Start Strata**.
-
-**From the kit folder**, run **`START.cmd`** to use the generated profile. If your kit includes **`START-OPTIONS.cmd`**, you can configure budgets and memory reserves there. Use one launch method per server at a time.
-
-[See the Strata connection settings](https://huggingface.co/spaces/sebast242/ShaetherLm/blob/main/settings%20connection%20start%20strata.png)
-
-With reasoning disabled, the Loop kits use a single pass. Standard Loop and Q5 use **Strata Terminal 0.2.28** and **CUDA engine 0.1.74**. Abliterated Loop uses **Strata 0.2.31**, **Control 0.1.80** and **CUDA engine 0.1.79**, with MTP drafting enabled.
-
-**Keep requested response budget** is enabled by default for new Strata profiles in ShaetherLm. If the requested budget exceeds the remaining context, the request can be rejected. Disabling it lets the budget be shortened to fit.
-
-[Standard Loop and Q5 instructions](https://github.com/sebast242-creator/Qwen4-35B-IQ4-LOOP-Q5-Strata-Kits-for-Windows) · [Abliterated Loop instructions](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Abliterated model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
-
-![Strata console running Qwen4 35B Q5_K_XL in standard mode](images/Qwen4-35B-A3B_Q5_K_XL_Strata%20.png)
-
-</details>
+**Local API:** `http://127.0.0.1:8194/v1`  
+**Model ID:** `qwen4-35b-a3b-aether-abliterated-ud-iq4_xs`
 
 ## Work with your assistant
 
