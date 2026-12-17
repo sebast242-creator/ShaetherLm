@@ -21,14 +21,6 @@ Chat with a local or cloud model, give an agent a task, and pick up where you le
 
 *Strata Console · Click to enlarge.*
 
-## Highlights from 1.5.0
-
-- **Conversation branches.** Try a different answer, plan or creative direction without losing the original chat. Organize branches and sub-branches by name and color in **Sessions**.
-- **Mood Pulse Vision.** Aether shifts her gaze as she thinks, reacts with a smile or a wink, and moves her lips in time with speech. Animated transitions connect Mandala, HAL and Vision.
-- **More selective memory.** Optional long-term memory filters routine confirmations and reuses matching preferences. Context cleanup skips inherited messages, even in sub-branches.
-- **Chat controls.** Right-click a local link to **Show in File Explorer**. Turn off **Display → Tools** to hide agent steps, tool calls and results while keeping the reply visible.
-- **Scientific calculator.** The agent can use 29 functions for calculations such as finding a slope, converting angles and measuring distances.
-
 [Explore all features in English or French](Description%20ShaetherLM%20EN%20FR.md)
 
 ## Get started
