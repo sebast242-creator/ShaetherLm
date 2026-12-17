@@ -6,13 +6,22 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.5.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.5.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.6.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm.1.6.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
-[![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/End%20work%20all%20open.png)](images/End%20work%20all%20open.png)
+[![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What’s new in 1.5.0
+## What’s new in 1.6.0
+
+- **Strata Console.** Open **Memory → Engine diagnostics → Console Strata** for live progress, Loop settings, hardware metrics and the last five requests. The console keeps the last readings visible if Strata disconnects, clearly marked as out of date.
+- **Refreshed workspace.** Compact controls on the right, with Context above the button pad and shortcuts on Send and Mic.
+
+<a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
+
+*Strata Console · Click to enlarge.*
+
+## Highlights from 1.5.0
 
 - **Conversation branches.** Try a different answer, plan or creative direction without losing the original chat. Organize branches and sub-branches by name and color in **Sessions**.
 - **Mood Pulse Vision.** Aether shifts her gaze as she thinks, reacts with a smile or a wink, and moves her lips in time with speech. Animated transitions connect Mandala, HAL and Vision.
@@ -44,7 +53,7 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.33**](https://github.com/Niko1221/Strata/releases/tag/v0.2.33), **Control 0.1.83** and the **q4-lite CUDA 13 engine 0.1.83**. The included Loop adapter uses three passes (T=3) with reasoning on and one pass (T=1) with reasoning off.
 
-**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
