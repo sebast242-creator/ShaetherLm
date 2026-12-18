@@ -6,20 +6,24 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.6.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm.1.6.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.6.1 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm.1.6.1.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What’s new in 1.6.0
+## What’s new in 1.6.1
 
-- **Strata Console.** Open **Memory → Engine diagnostics → Console Strata** for live progress, Loop settings, hardware metrics and the last five requests. The console keeps the last readings visible if Strata disconnects, clearly marked as out of date.
-- **Refreshed workspace.** Compact controls on the right, with Context above the button pad and shortcuts on Send and Mic.
+- **Schedule a message with Gong.** Right-click the message box, choose **Gong** and set a delay. Send once or repeat at regular intervals, with an optional chime. If the agent is busy, Gong waits a full interval before trying again.
+- **A more expressive Vision mode.** Tap the glass while Aether is thinking to see a ripple and one of four reactions. Watch for a broad smile when joy meets pride or tenderness.
+
+### Strata Console
+
+Open **Memory → Engine diagnostics → Console Strata** to follow prompt processing and generation, check the Loop setting, monitor hardware usage and review the last five requests. If Strata disconnects, the console marks the last readings as out of date and retries automatically.
 
 <a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
 
-*Strata Console · Click to enlarge.*
+*[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
 
 [Explore all features in English or French](Description%20ShaetherLM%20EN%20FR.md)
 
@@ -43,9 +47,9 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 ## Optional Windows kit · Qwen4 35B Abliterated Loop
 
-This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.33**](https://github.com/Niko1221/Strata/releases/tag/v0.2.33), **Control 0.1.83** and the **q4-lite CUDA 13 engine 0.1.83**. The included Loop adapter uses three passes (T=3) with reasoning on and one pass (T=1) with reasoning off.
+This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.34**](https://github.com/Niko1221/Strata/releases/tag/v0.2.34), **Control 0.1.84** and the **q4-lite CUDA 13 engine 0.1.84**. The included Loop adapter uses three passes (T=3) with reasoning on and one pass (T=1) with reasoning off.
 
-**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
@@ -59,12 +63,13 @@ This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-I
 
 ## Work with your assistant
 
-- **Chat and collaborate.** Read Markdown, code, tables, LaTeX equations and clickable links. Jump to earlier messages in the conversation library.
+- **Chat and collaborate.** Read Markdown, code, tables, LaTeX equations and clickable links. Jump to earlier messages in the conversation library. The compact controls sit beside the message box. Click **Context** above them to jump to the latest message.
 - **Delegate with Agent mode.** Give the assistant a goal and let it work through several steps. Send a clarification while it works, or use **STOP** to request an interruption.
 - **Work with files and documents.** Search and edit workspace files, read PDFs by page or section, inspect Word and Excel documents, create PDFs and apply targeted patches. Run Python or approved commands through the app’s execution controls.
 - **Research on the web.** Choose DuckDuckGo, Brave or Ollama Web. Video transcription depends on the source. A companion utility supports YouTube and Odysee.
 - **Speak, listen and show an image.** Use Groq Whisper for dictation, compatible Groq vision models for image analysis and Microsoft Edge TTS for speech. Follow the text, pause and resume playback.
 - **Reuse methods and workflows.** Activate skills for a task or connect an optional n8n instance to trigger workflows you authorize.
+- **Set a reminder for the agent.** For example, schedule “Check the build log and summarize any errors” every 30 minutes. If the agent is still working at the 30-minute mark, Gong tries again at 60 minutes. Click the amber indicator on **Send** to check the countdown, restart the timer or cancel it.
 
 Large tool outputs are saved in the Workspace while concise excerpts stay in the model’s context. The agent can return to the full output when needed.
 
@@ -110,7 +115,9 @@ Mood Pulse accompanies the tone expressed by the assistant. Enable it and click 
 
 The mandala contracts into HAL’s lens. On the next click, a ring of light reveals Aether. When you return to Mandala, she closes her eyes briefly before the pattern reappears.
 
-In **Vision**, Aether’s gaze, facial expressions and background lighting change as she works. Choose **Read aloud from here** to replay a reply with its expression when the conversation still contains that information.
+In **Vision**, Aether breathes gently at rest and while thinking. Move the pointer across the glass to guide her gaze and see the reflections shift. Tap several times while she thinks to see her wink, raise an eyebrow, roll her eyes and briefly close them. These animations run locally without extra calls to the model.
+
+Choose **Read aloud from here** to replay a reply with its expression when the conversation still contains that information.
 
 <table>
 <tr>
