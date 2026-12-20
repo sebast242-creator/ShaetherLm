@@ -6,16 +6,20 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.6.1 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm.1.6.1.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.6.2 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.2.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What’s new in 1.6.1
+## What’s new in 1.6.2
 
-- **Schedule a message with Gong.** Right-click the message box, choose **Gong** and set a delay. Send once or repeat at regular intervals, with an optional chime. If the agent is busy, Gong waits a full interval before trying again.
-- **A more expressive Vision mode.** Tap the glass while Aether is thinking to see a ripple and one of four reactions. Watch for a broad smile when joy meets pride or tenderness.
+- **Vision 2.0.** More natural expressions and spontaneous movements, with gradual sleep and wake transitions and expressions that carry across moments.
+- **Performance.** Smoother animations, faster session switching and better resource management.
+- **Context and long-term memory.** Better context cache reuse, improved memory consolidation and fewer redundant entries.
+- **Stability.** General optimizations and minor bug fixes.
+
+[Read the full 1.6.2 release notes](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)
 
 ### Strata Console
 
@@ -39,17 +43,21 @@ Open **Memory → Engine diagnostics → Console Strata** to follow prompt proce
 
 | Engine or service | What it offers |
 | --- | --- |
-| **Strata** | Local inference using GPU memory, system RAM and SSD, with an optional [Qwen4 Abliterated Loop kit](#optional-windows-kit--qwen4-35b-abliterated-loop). |
+| **Strata** | Local inference using GPU memory, system RAM and SSD, with optional [Qwen4 Abliterated Loop kits](#optional-windows-kits--qwen4-35b-abliterated-loop). |
 | **Ollama / BeeLlama** | Connect to a local model server. Ollama also provides cloud models with the appropriate account. |
 | **OpenAI / Anthropic / compatible APIs** | Connect to a hosted model or compatible endpoint. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
 
 Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
 
-## Optional Windows kit · Qwen4 35B Abliterated Loop
+## Optional Windows kits · Qwen4 35B Abliterated Loop
 
-This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.34**](https://github.com/Niko1221/Strata/releases/tag/v0.2.34), **Control 0.1.84** and the **q4-lite CUDA 13 engine 0.1.84**. The included Loop adapter uses three passes (T=3) with reasoning on and one pass (T=1) with reasoning off.
+These kits are separate from the ShaetherLm app. Choose **UD-IQ4_XS** for lower memory use or **UD-Q5_K_XL** for higher quantization precision.
 
-**[Download the Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+### IQ4_XS · Lighter on memory
+
+This kit runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally with [**Strata 0.2.34**](https://github.com/Niko1221/Strata/releases/tag/v0.2.34), **Control 0.1.84** and the **q4-lite CUDA 13 engine 0.1.84**. The included Loop adapter uses three passes (T=3) with reasoning enabled.
+
+**[Download IQ4 kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
@@ -60,6 +68,12 @@ This kit is separate from the ShaetherLm app. It runs **SC117 Qwen4-35B-A3B UD-I
 
 **Local API:** `http://127.0.0.1:8194/v1`  
 **Model ID:** `qwen4-35b-a3b-aether-abliterated-ud-iq4_xs`
+
+### Q5_K_XL · Higher precision
+
+**[Download Q5 kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.0.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.0.zip.sha) · [Q5 kit guide](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows)
+
+Allow at least **75 GB** of free SSD space. Use the Q5 guide for setup and connection; the IQ4 settings above are specific to that kit.
 
 ## Work with your assistant
 
