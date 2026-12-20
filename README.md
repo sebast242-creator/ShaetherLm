@@ -178,9 +178,9 @@ Prepare a ZIP containing `joueur.md`, `histoire.md`, `regles.md` and `carnet.md`
 
 ## User guides
 
-**[English guide · PDF](ShaetherLm_V1.5.0_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.5.0_Guide_FR.pdf)** · [Interface screenshots](images/)
+**[English guide · PDF](ShaetherLm_V1.6.3_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.6.3_Guide_FR.pdf)** · [Interface screenshots](images/)
 
-The illustrated 1.5.0 guides are also available from **Settings → User guide (EN / FR)**.
+Illustrated user guides for ShaetherLm 1.6.3.
 
 ## Privacy and control
 
