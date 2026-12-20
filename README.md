@@ -6,7 +6,7 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.6.3 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.3.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.6.3 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm.1.6.3.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
@@ -54,7 +54,7 @@ These kits are separate from the ShaetherLm app. Choose **UD-IQ4_XS** for lower 
 
 This kit runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally. Default with reasoning enabled: **Loop ×3**.
 
-**[Download IQ4 kit v1.1](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.1.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.1.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+**[Download IQ4 kit v1.1](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.1.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.1.zip.sha) · [Kit guide](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) · [Model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
@@ -68,7 +68,7 @@ This kit runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally. Default with reasoning 
 
 ### Q5_K_XL · Higher precision
 
-**[Download Q5 kit v1.1](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip.sha) · [Q5 kit guide](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows)
+**[Download Q5 kit v1.1](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip.sha) · [Q5 kit guide](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows)
 
 Default with reasoning enabled: **Loop ×2**. Allow at least **75 GB** of free SSD space. Use the Q5 guide for setup and connection; the IQ4 settings above are specific to that kit.
 
