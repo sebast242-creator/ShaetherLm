@@ -4,13 +4,17 @@
 
 ## English
 
-**ShaetherLm 1.6.1 — Work, create, and play with AI on Windows**
+**ShaetherLm 1.6.2 — Work, create, and play with AI on Windows**
 
 ShaetherLm is a free, multilingual AI workspace for Windows. Run a model on your PC or connect to a cloud service. Analyze documents, delegate multi-step tasks, or play a solo tabletop RPG.
 
-**[Download ShaetherLm 1.6.1 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
+**[Download ShaetherLm 1.6.2 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)**
 
 Ask the agent to compare two PDFs. From the same reply, explore a short executive summary in one branch and a detailed comparison in another. Reopen either conversation later in **Sessions**.
+
+### What’s new in 1.6.2
+
+**Vision 2.0** adds more natural expressions, spontaneous movements and expressions that carry over between activities. Animations are smoother and sessions reopen faster. The app reuses more of the context it has already processed and consolidates long-term memories with fewer duplicate entries. This release also includes stability fixes.
 
 ### Conversations and branches
 
@@ -21,7 +25,7 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 ### AI engines
 
 - ⚙️ **Switch between AI engines** — Run models locally with Strata, Ollama, or BeeLlama. Use Ollama’s cloud models or connect OpenAI, Anthropic, and other compatible APIs with your own key. Switch engines from within the app.
-- **Qwen4 on Windows** — The optional [IQ4_XS Abliterated Loop kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest) installs **Strata 0.2.34** with Control **0.1.84** and the q4-lite CUDA 13 engine **0.1.84**. Download the app and kit separately. The kit includes the Loop adapter and downloads the model weights during setup.
+- **Qwen4 on Windows** — Choose [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) for lower memory use or [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) for higher quantization precision. Both optional Abliterated Loop kits use **Strata 0.2.34**, Control **0.1.84** and the q4-lite CUDA 13 engine **0.1.84**. [Get the kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). The app is a separate download; the kits fetch the model weights during setup.
 - **Strata Console** — Open **Memory → Engine diagnostics → Console Strata** to see prompt reading and generation progress, the loaded Loop setting, VRAM and RAM use, loaded experts, disk throughput, and the last five requests. If Strata disconnects, the console keeps the last readings visible, marks them as out of date, and retries automatically. [See the console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
 ### Agent, tools, and documents
@@ -51,7 +55,7 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 ### Mood Pulse and role-playing
 
 - 🎭 **Mood Pulse** — Click the glass while the assistant is idle to cycle through **Mandala → HAL → Vision** with animated transitions. In Vision, Aether shifts her gaze as she thinks, smiles, winks and moves her lips in time with speech. **Read aloud from here** can replay the expression saved with a reply.
-- **Vision** — While Aether is thinking, move the cursor over the porthole to guide her gaze. Tap the glass for a ripple and up to four reactions, including a wink and an eye roll. Reflections follow your cursor. Breathing and expressions adapt to the task. When joy combines with pride or tenderness, Aether may break into a broad smile. The animations run locally without extra model calls.
+- **Vision 2.0** — At rest, Aether breathes, blinks and glances around on her own. Sleep and wake transitions are gradual, and expressions can carry over and blend as the activity changes. While she is thinking, her gaze can follow the pointer across the porthole, and tapping the glass triggers a ripple and a reaction. Animations preload progressively in a cache capped at 36 MiB and run locally without extra model calls.
 - 🎲 **Solo tabletop RPG** — The AI acts as game master. Start the included adventure, resume a saved game, or import your own scenario.
 
 *ShaetherLm © Sébast242 · Built for Windows with Python and Tkinter*
@@ -60,13 +64,17 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 
 ## Français
 
-**ShaetherLm 1.6.1 — Travaillez, créez et jouez avec l’IA sur Windows**
+**ShaetherLm 1.6.2 — Travaillez, créez et jouez avec l’IA sur Windows**
 
 ShaetherLm est un espace de travail IA gratuit et multilingue pour Windows. Faites tourner un modèle sur votre PC ou connectez un service cloud. Analysez des documents, confiez des tâches en plusieurs étapes à un agent ou jouez à un jeu de rôle sur table en solo.
 
-**[Télécharger ShaetherLm 1.6.1 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/latest)**
+**[Télécharger ShaetherLm 1.6.2 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)**
 
 Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez une synthèse en quelques lignes dans une branche et une comparaison détaillée dans une autre. Retrouvez les deux conversations dans **Sessions**.
+
+### Nouveautés de la 1.6.2
+
+**Vision 2.0** apporte des expressions plus naturelles, des mouvements spontanés et des émotions qui se prolongent d’une activité à l’autre. Les animations sont plus fluides et les sessions se rouvrent plus vite. L’application réutilise davantage le contexte déjà traité et regroupe mieux les souvenirs pour limiter les doublons. Cette version corrige aussi des problèmes de stabilité.
 
 ### Conversations et branches
 
@@ -77,7 +85,7 @@ Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez 
 ### Moteurs IA
 
 - ⚙️ **Moteurs interchangeables** — Faites tourner vos modèles en local avec Strata, Ollama ou BeeLlama. Utilisez les modèles cloud d’Ollama ou connectez OpenAI, Anthropic et d’autres API compatibles avec votre clé. Changez de moteur depuis l’application.
-- **Qwen4 sous Windows** — Le [kit facultatif IQ4_XS Abliterated Loop v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest) installe **Strata 0.2.34** avec Control **0.1.84** et le moteur q4-lite CUDA 13 **0.1.84**. L’application et le kit se téléchargent séparément. Le kit inclut l’adaptateur Loop et télécharge les poids du modèle pendant l’installation.
+- **Qwen4 sous Windows** — Choisissez [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) pour économiser de la mémoire, ou [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) pour une quantification plus précise. Les deux kits Abliterated Loop utilisent **Strata 0.2.34**, Control **0.1.84** et le moteur q4-lite CUDA 13 **0.1.84**. [Retrouvez les kits sur GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). L’application se télécharge séparément ; les kits récupèrent les poids pendant l’installation.
 - **Console Strata** — Ouvrez **Memory → Engine diagnostics → Console Strata** pour suivre la lecture du prompt et la génération, le réglage Loop chargé, l’utilisation de la VRAM et de la RAM, les experts chargés, le débit disque et les cinq dernières requêtes. En cas de coupure, la console conserve les dernières mesures, indique qu’elles ne sont plus à jour et tente de se reconnecter automatiquement. [Voir la console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
 ### Agent, outils et documents
@@ -107,7 +115,7 @@ Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez 
 ### Mood Pulse et jeu de rôle
 
 - 🎭 **Mood Pulse** — Au repos, cliquez sur le hublot pour passer de **Mandala** à **HAL**, puis à **Vision** avec des transitions animées. En mode Vision, Aether déplace son regard lorsqu’elle réfléchit, sourit, fait des clins d’œil et synchronise ses lèvres avec la voix. **Read aloud from here** reprend aussi l’expression associée à la réponse lorsqu’elle est disponible.
-- **Vision** — Pendant la réflexion, déplacez la souris sur le hublot pour guider le regard d’Aether. Tapotez la vitre pour déclencher une onde et jusqu’à quatre réactions, du clin d’œil aux yeux levés au ciel. Les reflets suivent le curseur. La respiration et les expressions s’adaptent à l’activité. Quand la joie se mêle à la fierté ou à la tendresse, Aether peut afficher un grand sourire. Ces animations sont gérées localement, sans solliciter le modèle.
+- **Vision 2.0** — Au repos, Aether respire, cligne des yeux et déplace spontanément son regard. Elle s’endort et se réveille progressivement ; ses expressions évoluent avec l’activité et peuvent se combiner plutôt que de disparaître d’un coup. Pendant la réflexion, son regard peut suivre la souris sur le hublot et un tapotement déclenche une onde et une réaction. Les animations sont préchargées progressivement dans un cache limité à 36 Mio et s’exécutent localement, sans appel supplémentaire au modèle.
 - 🎲 **Jeu de rôle sur table en solo** — L’IA mène la partie. Lancez l’aventure incluse, reprenez une partie sauvegardée ou importez votre propre scénario.
 
 *ShaetherLm © Sébast242 · Application Windows développée en Python/Tkinter*

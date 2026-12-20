@@ -19,7 +19,7 @@ Chat with a local or cloud model, give an agent a task, and pick up where you le
 - **Context and long-term memory.** Better context cache reuse, improved memory consolidation and fewer redundant entries.
 - **Stability.** General optimizations and minor bug fixes.
 
-[Read the full 1.6.2 release notes](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)
+[Explore all ShaetherLm features · English / Français](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
 
 ### Strata Console
 
@@ -28,8 +28,6 @@ Open **Memory → Engine diagnostics → Console Strata** to follow prompt proce
 <a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
 
 *[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
-
-[Explore all features in English or French](Description%20ShaetherLM%20EN%20FR.md)
 
 ## Get started
 
