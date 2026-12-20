@@ -4,17 +4,19 @@
 
 ## English
 
-**ShaetherLm 1.6.2 — Work, create, and play with AI on Windows**
+**ShaetherLm 1.6.3 — Work, create, and play with AI on Windows**
 
 ShaetherLm is a free, multilingual AI workspace for Windows. Run a model on your PC or connect to a cloud service. Analyze documents, delegate multi-step tasks, or play a solo tabletop RPG.
 
-**[Download ShaetherLm 1.6.2 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)**
+**[Download ShaetherLm 1.6.3 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.3.exe)**
 
 Ask the agent to compare two PDFs. From the same reply, explore a short executive summary in one branch and a detailed comparison in another. Reopen either conversation later in **Sessions**.
 
-### What’s new in 1.6.2
+### What's new in 1.6.3
 
-**Vision 2.0** adds more natural expressions, spontaneous movements and expressions that carry over between activities. Animations are smoother and sessions reopen faster. The app reuses more of the context it has already processed and consolidates long-term memories with fewer duplicate entries. This release also includes stability fixes.
+- **Faster session switching** — Optimized conversation loading and saving, especially for long sessions.
+- **New `/stop_run_command` command** — Interrupt a running command (for example, to stop a Godot test run) without stopping the agent's task. Automatic reminders appear every five minutes.
+- **General performance improvements** — A smoother, more responsive experience.
 
 ### Conversations and branches
 
@@ -25,7 +27,7 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 ### AI engines
 
 - ⚙️ **Switch between AI engines** — Run models locally with Strata, Ollama, or BeeLlama. Use Ollama’s cloud models or connect OpenAI, Anthropic, and other compatible APIs with your own key. Switch engines from within the app.
-- **Qwen4 on Windows** — Choose [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) for lower memory use or [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) for higher quantization precision. Both optional Abliterated Loop kits use **Strata 0.2.34**, Control **0.1.84** and the q4-lite CUDA 13 engine **0.1.84**. [Get the kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). The app is a separate download; the kits fetch the model weights during setup.
+- **Qwen4 on Windows** — Choose [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) for lower memory use or [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) for higher quantization precision. Both optional v1.1 Abliterated Loop kits use **Strata 0.2.36**, Control **0.1.87** and the q4-lite CUDA 13 engine **0.1.84**. IQ4 defaults to Loop ×3 with reasoning enabled; Q5 defaults to ×2. [Get the kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). The app is a separate download; the kits fetch the model weights during setup.
 - **Strata Console** — Open **Memory → Engine diagnostics → Console Strata** to see prompt reading and generation progress, the loaded Loop setting, VRAM and RAM use, loaded experts, disk throughput, and the last five requests. If Strata disconnects, the console keeps the last readings visible, marks them as out of date, and retries automatically. [See the console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
 ### Agent, tools, and documents
@@ -64,17 +66,19 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 
 ## Français
 
-**ShaetherLm 1.6.2 — Travaillez, créez et jouez avec l’IA sur Windows**
+**ShaetherLm 1.6.3 — Travaillez, créez et jouez avec l’IA sur Windows**
 
 ShaetherLm est un espace de travail IA gratuit et multilingue pour Windows. Faites tourner un modèle sur votre PC ou connectez un service cloud. Analysez des documents, confiez des tâches en plusieurs étapes à un agent ou jouez à un jeu de rôle sur table en solo.
 
-**[Télécharger ShaetherLm 1.6.2 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)**
+**[Télécharger ShaetherLm 1.6.3 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.3.exe)**
 
 Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez une synthèse en quelques lignes dans une branche et une comparaison détaillée dans une autre. Retrouvez les deux conversations dans **Sessions**.
 
-### Nouveautés de la 1.6.2
+### Nouveautés de la 1.6.3
 
-**Vision 2.0** apporte des expressions plus naturelles, des mouvements spontanés et des émotions qui se prolongent d’une activité à l’autre. Les animations sont plus fluides et les sessions se rouvrent plus vite. L’application réutilise davantage le contexte déjà traité et regroupe mieux les souvenirs pour limiter les doublons. Cette version corrige aussi des problèmes de stabilité.
+- **Changement de session plus rapide** — Le chargement et l’enregistrement des conversations sont optimisés, surtout pour les sessions longues.
+- **Nouvelle commande `/stop_run_command`** — Interrompez une commande en cours (par exemple, pour arrêter un test Godot) sans arrêter la tâche de l’agent. Un rappel automatique s’affiche toutes les cinq minutes.
+- **Améliorations générales des performances** — L’application est plus fluide et plus réactive.
 
 ### Conversations et branches
 
@@ -85,7 +89,7 @@ Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez 
 ### Moteurs IA
 
 - ⚙️ **Moteurs interchangeables** — Faites tourner vos modèles en local avec Strata, Ollama ou BeeLlama. Utilisez les modèles cloud d’Ollama ou connectez OpenAI, Anthropic et d’autres API compatibles avec votre clé. Changez de moteur depuis l’application.
-- **Qwen4 sous Windows** — Choisissez [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) pour économiser de la mémoire, ou [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) pour une quantification plus précise. Les deux kits Abliterated Loop utilisent **Strata 0.2.34**, Control **0.1.84** et le moteur q4-lite CUDA 13 **0.1.84**. [Retrouvez les kits sur GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). L’application se télécharge séparément ; les kits récupèrent les poids pendant l’installation.
+- **Qwen4 sous Windows** — Choisissez [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) pour économiser de la mémoire, ou [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) pour une quantification plus précise. Les deux kits Abliterated Loop v1.1 utilisent **Strata 0.2.36**, Control **0.1.87** et le moteur q4-lite CUDA 13 **0.1.84**. Avec le raisonnement activé, IQ4 utilise le Loop ×3 par défaut, et Q5 le ×2. [Retrouvez les kits sur GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2). L’application se télécharge séparément ; les kits récupèrent les poids pendant l’installation.
 - **Console Strata** — Ouvrez **Memory → Engine diagnostics → Console Strata** pour suivre la lecture du prompt et la génération, le réglage Loop chargé, l’utilisation de la VRAM et de la RAM, les experts chargés, le débit disque et les cinq dernières requêtes. En cas de coupure, la console conserve les dernières mesures, indique qu’elles ne sont plus à jour et tente de se reconnecter automatiquement. [Voir la console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
 ### Agent, outils et documents
