@@ -6,18 +6,17 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.6.2 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.2.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.6.3 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.3.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What’s new in 1.6.2
+## What's new in 1.6.3
 
-- **Vision 2.0.** More natural expressions and spontaneous movements, with gradual sleep and wake transitions and expressions that carry across moments.
-- **Performance.** Smoother animations, faster session switching and better resource management.
-- **Context and long-term memory.** Better context cache reuse, improved memory consolidation and fewer redundant entries.
-- **Stability.** General optimizations and minor bug fixes.
+- **Faster session switching** — Optimized conversation loading and saving, especially for long sessions.
+- **New `/stop_run_command` command** — Interrupt a running command (for example, to stop a Godot test run) without stopping the agent's task. Automatic reminders appear every five minutes.
+- **General performance improvements** — A smoother, more responsive experience.
 
 [Explore all ShaetherLm features · English / Français](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
 
