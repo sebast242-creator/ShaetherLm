@@ -100,11 +100,11 @@ In **Ask** mode, long-term memory starts unchecked for a new profile. ShaetherLm
 
 </details>
 
-## Mood Pulse · Mandala, HAL and Vision
+## Mood Pulse · Presence, HAL, Vision and Iris
 
-Mood Pulse accompanies the tone expressed by the assistant. Enable it and click the glass porthole while the assistant is idle to cycle through **Mandala → HAL → Vision**.
+Mood Pulse accompanies the tone expressed by the assistant. Enable it and click the glass porthole while the assistant is idle to switch between four appearances: **Presence, HAL, Vision and Iris**.
 
-The mandala contracts into HAL’s lens. On the next click, a ring of light reveals Aether. When you return to Mandala, she closes her eyes briefly before the pattern reappears.
+The mandala contracts into HAL’s lens, and a ring of light reveals Aether in Vision mode.
 
 In **Vision**, Aether breathes gently at rest and while thinking. Move the pointer across the glass to guide her gaze and see the reflections shift. Tap several times while she thinks to see her wink, raise an eyebrow, roll her eyes and briefly close them. These animations run locally without extra calls to the model.
 
@@ -112,9 +112,10 @@ Choose **Read aloud from here** to replay a reply with its expression when the c
 
 <table>
 <tr>
-<td align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="155" alt="Mood Pulse animated mandala"></a><br><strong>Mandala</strong></td>
+<td align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="155" alt="Mood Pulse in Presence mode"></a><br><strong>Presence</strong></td>
 <td align="center"><a href="images/HAL%20MOOD.png"><img src="images/HAL%20MOOD.png" width="155" alt="Mood Pulse in HAL mode"></a><br><strong>HAL</strong></td>
 <td align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="155" alt="Aether’s portrait in Vision mode"></a><br><strong>Vision</strong></td>
+<td align="center"><a href="images/moodpulse%20iris.png"><img src="images/moodpulse%20iris.png" width="155" alt="Mood Pulse in Iris mode"></a><br><strong>Iris</strong></td>
 </tr>
 </table>
 
