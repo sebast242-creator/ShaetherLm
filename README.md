@@ -48,7 +48,7 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 ## Optional Windows kits · Qwen4 35B Abliterated Loop
 
-These kits are separate from the ShaetherLm app. Choose **UD-IQ4_XS** for lower memory use or **UD-Q5_K_XL** for higher quantization precision. Both v1.2 kits use [Strata 0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37) with **Control 0.1.89** and the **q4-lite CUDA 13 engine 0.1.89**.
+These kits are separate from the ShaetherLm app. Choose **UD-IQ4_XS** for lower memory use or **UD-Q5_K_XL** and **UD-Q6_K_XL** for higher quantization precision. The IQ4 and Q5 v1.2 kits use [Strata 0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37) with **Control 0.1.89** and the **q4-lite CUDA 13 engine 0.1.89**.
 
 ### IQ4_XS · Lighter on memory
 
@@ -71,6 +71,34 @@ This kit runs **SC117 Qwen4-35B-A3B UD-IQ4_XS** locally. Default with reasoning 
 **[Download Q5 kit v1.2](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.2.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.2.zip.sha) · [Q5 kit guide](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows)
 
 Default with reasoning enabled: **Loop ×2**. Allow at least **75 GB** of free SSD space. Use the Q5 guide for setup and connection; the IQ4 settings above are specific to that kit.
+
+### Q6_K_XL · Highest precision of the three
+
+**[Download Q6 kit v1.2](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q6_K_XL_LOOPED_Windows_Kit_v1.2.zip)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q6_K_XL_LOOPED_Windows_Kit_v1.2.zip.sha)
+
+## Qwen4 35B A3B Abliterated on a 16 GB RTX 5070 Ti
+
+Windows · RTX 5070 Ti (16 GB) · 32 GB RAM · Strata engine 0.1.89 · 134,144-token context window
+
+**IQ4_XS at ×1** led the seven runs at **935 tok/s** for prompt reading and **150.2 tok/s** for generation. IQ4_XS at ×3 and UD-Q6_K_XL at ×1 both generated about 58 tokens per second, but IQ4_XS read new prompts about 41% faster.
+
+Select any console screenshot to open it at full size.
+
+| Quantization | Passes | Read (tok/s) | Generate (tok/s) | RAM (GiB) | Strata Console |
+|:---|:---:|---:|---:|---:|:---:|
+| **IQ4_XS** | ×1 | 935 | 150.2 | 20.8 | [<img src="./benchmarks/qwen4-35b/iq4-xs-x1.png" width="136" alt="Enlarge IQ4_XS ×1 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/iq4-xs-x1.png) |
+| **IQ4_XS** | ×2 | 529 | 82.4 | 21.8 | [<img src="./benchmarks/qwen4-35b/iq4-xs-x2.png" width="136" alt="Enlarge IQ4_XS ×2 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/iq4-xs-x2.png) |
+| **IQ4_XS** | ×3 | 371 | 58.1 | 22.7 | [<img src="./benchmarks/qwen4-35b/iq4-xs-x3.png" width="136" alt="Enlarge IQ4_XS ×3 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/iq4-xs-x3.png) |
+| **UD-Q5_K_XL** | ×1 | 327 | 86.7 | 26.4 | [<img src="./benchmarks/qwen4-35b/ud-q5-k-xl-x1.png" width="136" alt="Enlarge UD-Q5_K_XL ×1 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/ud-q5-k-xl-x1.png) |
+| **UD-Q5_K_XL** | ×2 | 183 | 50.9 | 25.8 | [<img src="./benchmarks/qwen4-35b/ud-q5-k-xl-x2.png" width="136" alt="Enlarge UD-Q5_K_XL ×2 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/ud-q5-k-xl-x2.png) |
+| **UD-Q6_K_XL** | ×1 | 263 | 58.7 | 26.9 | [<img src="./benchmarks/qwen4-35b/ud-q6-k-xl-x1.png" width="136" alt="Enlarge UD-Q6_K_XL ×1 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/ud-q6-k-xl-x1.png) |
+| **UD-Q6_K_XL** | ×2 | 157 | 43.8 | 28.8 | [<img src="./benchmarks/qwen4-35b/ud-q6-k-xl-x2.png" width="136" alt="Enlarge UD-Q6_K_XL ×2 console">](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/benchmarks/qwen4-35b/ud-q6-k-xl-x2.png) |
+
+**How to read the results**
+
+Each row covers the five completed requests shown in its screenshot. For each phase, we divided total tokens by total time in the Strata logs. Reading excludes tokens reused from cache. The console’s “Run avg.” can cover a different set of requests. RAM shows total system usage at capture time.
+
+×1 runs without Loop. ×2 and ×3 use two and three passes. Prompt lengths and cache reuse varied across sessions. These results measure speed, not answer quality.
 
 ## Work with your assistant
 
