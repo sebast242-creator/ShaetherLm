@@ -48,7 +48,7 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 ## Optional Windows kits · Qwen4 35B Abliterated Loop
 
-Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with Strata. The kits are separate from the app.
+Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with **Strata 0.2.42** (Control and q4-lite CUDA 13 engine 0.1.94). The kits are separate from the app.
 
 **[Compare performance and download a Windows kit →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3#user-content-qwen4-kits)**
 
