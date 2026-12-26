@@ -53,7 +53,7 @@ Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with **Strata 
 
 **[Compare performance and download a Windows kit →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0#user-content-qwen4-kits)**
 
-**Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0 (experimental)** — Local text and agent tools via Strata 0.2.44 (Control 0.1.96, q4-lite CUDA 13 0.1.94). 133,120-token starter context, port 8199, 115 GiB free SSD during installation; tested on RTX 5070 Ti 16 GB / 32 GB RAM. No Loop, native vision or desktop automation. The small kit downloads and converts the original [bartowski GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) locally; twelve expert tensors are requantized to Q8_0 (lossy adaptation). [Get the kit on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
+**Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0 (experimental)** — Local text and agent tools via Strata 0.2.44 (Control 0.1.96, q4-lite CUDA 13 0.1.94). 133,120-token starter context, port 8199, 115 GiB free SSD during installation; tested on RTX 5070 Ti 16 GB / 32 GB RAM. No Loop, native vision or desktop automation. The small kit downloads and converts the original [bartowski GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) locally; twelve expert tensors are requantized to Q8_0 (lossy adaptation). [Get the kit on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0). · [Installation guide](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
 
 **Meta Muse-Glimmer 1.5 30B GSQ-RCO IQ3_S** — [Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
 
