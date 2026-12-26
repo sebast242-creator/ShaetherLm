@@ -6,17 +6,18 @@
 
 Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
 
-**[Download 1.6.3 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm.1.6.3.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.7.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm.1.7.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
 
 </div>
 
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What's new in 1.6.3
+## What's new in 1.7.0
 
-- **Faster session switching** — Optimized conversation loading and saving, especially for long sessions.
-- **New `/stop_run_command` command** — Interrupt a running command (for example, to stop a Godot test run) without stopping the agent's task. Automatic reminders appear every five minutes.
-- **General performance improvements** — A smoother, more responsive experience.
+- **Faster, lighter workspace** — Modular desktop code, smoother long conversations and on-demand loading of voice, PDFs and equations.
+- **Vision 2.1** — A more natural gaze follows typing and pauses, with new expressions and transitions that yield to listening, speech and agent activity.
+- **Agent and memory controls** — Repeated tool-cycle protection, configurable long-command handling, and independent A/B/C long-term memory profiles.
+- **More flexible Strata** — Start and stop servers from Settings, switch models, see reasoning effort in the console, and configure context up to 512,000 tokens where supported.
 
 [Explore all ShaetherLm features · English / Français](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
 
@@ -50,7 +51,11 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with **Strata 0.2.42** (Control and q4-lite CUDA 13 engine 0.1.94). The kits are separate from the app.
 
-**[Compare performance and download a Windows kit →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3#user-content-qwen4-kits)**
+**[Compare performance and download a Windows kit →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0#user-content-qwen4-kits)**
+
+**Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0 (experimental)** — Local text and agent tools via Strata 0.2.44 (Control 0.1.96, q4-lite CUDA 13 0.1.94). 133,120-token starter context, port 8199, 115 GiB free SSD during installation; tested on RTX 5070 Ti 16 GB / 32 GB RAM. No Loop, native vision or desktop automation. The small kit downloads and converts the original [bartowski GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) locally; twelve expert tensors are requantized to Q8_0 (lossy adaptation). [Get the kit on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
+
+**Meta Muse-Glimmer 1.5 30B GSQ-RCO IQ3_S** — [Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
 
 ## Work with your assistant
 
@@ -159,9 +164,9 @@ Prepare a ZIP containing `joueur.md`, `histoire.md`, `regles.md` and `carnet.md`
 
 ## User guides
 
-**[English guide · PDF](ShaetherLm_V1.6.3_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.6.3_Guide_FR.pdf)** · [Interface screenshots](images/)
+**[English guide · PDF](ShaetherLm_V1.7.0_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.7.0_Guide_FR.pdf)** · [Interface screenshots](images/)
 
-Illustrated user guides for ShaetherLm 1.6.3.
+Illustrated user guides for ShaetherLm 1.7.0.
 
 ## Privacy and control
 
