@@ -135,7 +135,7 @@ Choose **Read aloud from here** to replay a reply with its expression when the c
 </tr>
 </table>
 
-[![ShaetherLm workspace with Vision active](images/workspace%20moodpulse%20vision%20mode.png)](images/workspace%20moodpulse%20vision%20mode.png)
+[![ShaetherLm workspace with Vision active](images/Aether%20working.png)](images/Aether%20working.png)
 
 </details>
 
