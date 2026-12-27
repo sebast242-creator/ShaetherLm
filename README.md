@@ -92,7 +92,9 @@ Open **Sessions** to resume a saved chat. **Checkpoints** capture your progress,
 
 **Branches share Workspace files and optional long-term memory.** Returning to a parent conversation or deleting a branch leaves file edits and saved memories in place.
 
-In **Ask** mode, long-term memory starts unchecked for a new profile. ShaetherLm remembers your confirmed choice. You can review proposed memories against their sources, edit or remove entries, and pin useful details.
+At startup, ShaetherLm preselects your last session when available and shows its memory profile (Default, A, B or C). Select **Continue** to resume, or choose another session or a new chat.
+
+Long-term memory is off by default for new profiles. ShaetherLm remembers your choice. You can review proposed memories against their sources, edit or remove entries, and pin useful details.
 
 <details>
 <summary><strong>Session and memory screenshots</strong></summary>
