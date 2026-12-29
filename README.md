@@ -57,9 +57,9 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 | Kit | What to use it for |
 |---|---|
-| [Agent-Venus Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis, coding and Agent Desktop. [Download Vision ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.0.zip) |
-| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) | Compare IQ4_XS, Q5_K_XL and Q6_K_XL with different Loop settings. [Benchmarks and downloads](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) |
-| [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip) | Text-only inference through the compatible API. |
+| [Agent-Venus Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis, coding and Agent Desktop. Vision kit v1.0 updated to Strata 0.2.45 (engine/Control 0.1.97). [Download Vision ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.0.zip) |
+| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) | Compare IQ4_XS, Q5_K_XL and Q6_K_XL with different Loop settings. Kits v1.3 updated to Strata 0.2.45 (engine/Control 0.1.97); Q6 now starts at 32,768 tokens. [Benchmarks and downloads](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) |
+| [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip) | Text-only inference through the compatible API; this kit remains on Strata 0.2.42. |
 
 ### Strata Console
 
