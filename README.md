@@ -2,23 +2,81 @@
 
 # ShaetherLm
 
-**A free, multilingual AI workspace for Windows**
+**A free, multilingual AI workspace for Windows 10 and 11**
 
-Chat with local or cloud models, work on files, and keep your projects organized across sessions. With **Agent Desktop**, a local model can also see and use the Windows apps you choose.
+Work with local or cloud models, pick up a project where you left off, or let Aether run a tabletop adventure.
 
-**[Download 1.8.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.8.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.8.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes & kits](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0) · [User guides](#user-guides)
 
-[Try Agent Desktop](#agent-desktop) · [Choose a model](#choose-where-your-model-runs) · [Explore all features in English or French](Description%20ShaetherLM%20EN%20FR.md)
+<table>
+<tr>
+<td align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="119" alt="Mood Pulse in Presence mode"></a><br><strong>Presence</strong></td>
+<td align="center"><a href="images/HAL%20MOOD.png"><img src="images/HAL%20MOOD.png" width="119" alt="Mood Pulse in HAL mode"></a><br><strong>HAL</strong></td>
+<td align="center"><a href="images/moodpulse%20iris.png"><img src="images/moodpulse%20iris.png" width="119" alt="Mood Pulse in Iris mode"></a><br><strong>Iris</strong></td>
+<td align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="119" alt="Aether’s portrait in Vision mode"></a><br><strong>Vision</strong></td>
+</tr>
+</table>
+
+**[Take the interactive tour ↗](https://sebast242-shaetherlm.static.hf.space/)** · [Agent Desktop](#agent-desktop) · [Features · EN / FR](https://sebast242-shaetherlm.static.hf.space/features.html) · [Compare 8 configurations](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-benchmarks)
 
 </div>
 
+## Get started
+
+1. **Open ShaetherLm.** Run the portable EXE from a writable folder, or install the Microsoft Store edition. Store updates follow their own schedule.
+2. **Choose your model.** Open **Settings → Connection** and configure a local engine or an online provider. Engines, models and access are set up separately.
+3. **Choose your Workspace.** In **Settings → Assistant**, select the folder for your assistant’s files. Save your settings, then chat, attach a document or enable **Agent**.
+
+> Read the notes in my project folder and suggest two ways to organize them. Leave the files untouched.
+
+### Choose where your model runs
+
+Already have a model or API account? Connect it directly. For a first local setup with Strata, [choose a Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits).
+
+| Engine or service | What it offers |
+| --- | --- |
+| **Strata** | Run models locally using GPU memory, system RAM and SSD. |
+| **Ollama / BeeLlama** | Connect to a local model server. Ollama also provides cloud models with the appropriate account. |
+| **OpenAI / Anthropic / compatible APIs** | Connect to a hosted model or compatible endpoint. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
+
+Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
+
+<details>
+<summary><strong>Optional Windows kits · Agent-Venus, Qwen4 and Muse-Glimmer</strong></summary>
+
+| Kit | What it offers |
+| --- | --- |
+| [Agent-Venus 35BA3B Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis and Agent Desktop. [Vision ZIP v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.0.zip) |
+| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits) | IQ4_XS, Q5_K_XL or Q6_K_XL. [Compare reading and generation speeds](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-benchmarks). |
+| [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip) | Text-only inference through the compatible API with Strata 0.2.42. |
+
+[Downloads, checksums and hardware requirements](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits)
+
+</details>
+
+<details>
+<summary><strong>See the workspace and Strata Console</strong></summary>
+
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
+
+### Strata Console
+
+Open **Memory → Engine diagnostics → Console Strata** to follow prompt processing and generation, check the Loop setting, monitor hardware usage and review the last five requests. If Strata disconnects, the console marks the last readings as out of date and retries automatically.
+
+<a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
+
+*[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
+
+</details>
 
 ## Agent Desktop
 
-In 1.8.0, ask the assistant to read a window, scroll through a page in Firefox, or type into an editor. You choose which windows it can see and which it can control.
+Give Aether a window to inspect, then ask it to scroll through a page in Firefox or type into an editor. Choose **View only** or **Control** for each window. Press **F8** to stop control.
 
-**Agent Desktop requires the [Agent-Venus Q5_K_M Vision kit](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) running locally with Strata.** You can use the rest of ShaetherLm with other supported models.
+**Agent Desktop requires the [Agent-Venus 35BA3B Q5_K_M Vision kit](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) running locally with Strata.** You can use the rest of ShaetherLm with other supported models.
+
+<details>
+<summary><strong>Try it in Notepad · Instructions and screenshots</strong></summary>
 
 1. In **Settings → Connection**, select the kit folder and Vision profile. Enable **Read images**, start Strata on port `8200` and wait for **Strata ready**.
 2. Open a blank Notepad document. In **Agent → Agent Desktop**, select only Notepad with **Control**, then click **Enable Desktop**. The Agent indicator turns orange.
@@ -35,41 +93,19 @@ In 1.8.0, ask the assistant to read a window, scroll through a page in Firefox, 
 
 **View only** allows observation. **Control** also allows clicks, scrolling and keyboard input. ShaetherLm and its Strata Console stay view only. Screenshots are analyzed locally. Stay at the computer while the agent works. **F8** cannot undo an action already sent.
 
-## Get started
-
-1. **Get the app.** Download the portable Windows EXE or install ShaetherLm from the Microsoft Store. Store updates follow their own release schedule.
-2. **Choose your model.** Open **Settings → Connection** and configure a local engine or an online provider. Engines, models and access are set up separately.
-3. **Choose your Workspace.** In **Settings → Assistant**, select the folder for your assistant’s files. Save your settings, then chat, attach a document or enable **Agent**.
-
-**Try asking** “Read the notes in my project folder and suggest two ways to organize them. Leave the files untouched.” Then right-click the reply and choose **Create branch here** to explore one idea.
-
-### Choose where your model runs
-
-| Engine or service | What it offers |
-| --- | --- |
-| **Strata** | Run models locally using GPU memory, system RAM and SSD. [Browse Windows kits](#optional-windows-kits). |
-| **Ollama / BeeLlama** | Connect to a local model server. Ollama also provides cloud models with the appropriate account. |
-| **OpenAI / Anthropic / compatible APIs** | Connect to a hosted model or compatible endpoint. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
-
-Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
-
-### Optional Windows kits
-
-| Kit | What to use it for |
-|---|---|
-| [Agent-Venus Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis, coding and Agent Desktop. Vision kit v1.0 updated to Strata 0.2.45 (engine/Control 0.1.97). [Download Vision ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.0.zip) |
-| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) | Compare IQ4_XS, Q5_K_XL and Q6_K_XL with different Loop settings. Kits v1.3 updated to Strata 0.2.45 (engine/Control 0.1.97); Q6 now starts at 32,768 tokens. [Benchmarks and downloads](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) |
-| [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip) | Text-only inference through the compatible API; this kit remains on Strata 0.2.42. |
-
-### Strata Console
-
-Open **Memory → Engine diagnostics → Console Strata** to follow prompt processing and generation, check the Loop setting, monitor hardware usage and review the last five requests. If Strata disconnects, the console marks the last readings as out of date and retries automatically.
-
-<a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
-
-*[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
+</details>
 
 ## Work with your assistant
+
+| Try a task | How it works |
+| --- | --- |
+| **Compare two documents** | Attach the files and ask for a summary. Create a branch from the reply to explore a different interpretation. |
+| **Review a project** | Give Agent a workspace, ask it to check the code and follow its progress. Send a clarification or use **STOP** while it works. |
+| **Schedule a check** | Use Gong to ask for a build log summary every 30 minutes. |
+| **Listen to a reply** | Choose **Read aloud from here**. Vision can replay the expression saved with the reply. |
+
+<details>
+<summary><strong>Documents, tools, voice and automation</strong></summary>
 
 - **Chat and collaborate.** Read Markdown, code, tables, LaTeX equations and clickable links. Jump to earlier messages in the conversation library. The compact controls sit beside the message box. Click **Context** above them to jump to the latest message.
 - **Delegate with Agent mode.** Give the assistant a goal and let it work through several steps. Send a clarification while it works, or use **STOP** to request an interruption.
@@ -83,16 +119,10 @@ Large tool outputs are saved in the Workspace while concise excerpts stay in the
 
 [Read the full ShaetherLm feature overview (EN / FR)](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
 
-<details>
-<summary><strong>See Agent at work and explore the settings</strong></summary>
-
-![Aether working through a task in Agent mode](images/Aether%20working.png)
-
-[Display](images/Display.png) · [Assistant settings](images/settings%20assistant.png) · [Skills](images/settings%20skills.png) · [Services](images/settings%20services.png) · [n8n](images/settings%20n8n.png)
-
 </details>
 
-## Pick up where you left off
+<details>
+<summary><strong>Sessions, branches and long-term memory</strong></summary>
 
 Open **Sessions** to resume a saved chat. **Checkpoints** capture your progress, and manual or automatic **context cleaning** summarizes earlier exchanges to make room for new work.
 
@@ -108,9 +138,6 @@ At startup, ShaetherLm preselects your last session when available and shows its
 
 Long-term memory is off by default for new profiles. ShaetherLm remembers your choice. You can review proposed memories against their sources, edit or remove entries, and pin useful details.
 
-<details>
-<summary><strong>Session and memory screenshots</strong></summary>
-
 | Choose a session at startup | Review long-term memory |
 | --- | --- |
 | [![Startup memory and session picker](images/memory%20at%20startup.png)](images/memory%20at%20startup.png) | [![Long-term memory with sources and editing controls](images/long%20term%20memory.png)](images/long%20term%20memory.png) |
@@ -119,27 +146,29 @@ Long-term memory is off by default for new profiles. ShaetherLm remembers your c
 
 </details>
 
-## Mood Pulse · Presence, HAL, Iris and Vision
+<details>
+<summary><strong>See Agent at work and explore the settings</strong></summary>
 
-Mood Pulse accompanies the tone expressed by the assistant. Enable it and click the glass porthole while the assistant is idle to switch between four appearances: **Presence, HAL, Iris and Vision**.
+![Aether working through a task in Agent mode](images/Aether%20working.png)
+
+[Display](images/Display.png) · [Assistant settings](images/settings%20assistant.png) · [Skills](images/settings%20skills.png) · [Services](images/settings%20services.png) · [n8n](images/settings%20n8n.png)
+
+</details>
+
+## Mood Pulse
+
+Enable Mood Pulse and click the glass while Aether is idle to switch between **Presence, HAL, Iris and Vision**. In Vision, move the pointer across the glass to guide her gaze. Try tapping the glass while she thinks.
+
+[Preview the four modes](https://sebast242-shaetherlm.static.hf.space/#mood-pulse) · [Feature reference in English and French](Description%20ShaetherLM%20EN%20FR.md)
+
+<details>
+<summary><strong>Vision 2.1 · Expressions and screenshots</strong></summary>
 
 The mandala contracts into HAL’s lens, and a ring of light reveals Aether in Vision mode.
 
 In **Vision**, Aether breathes gently at rest and while thinking. Move the pointer across the glass to guide her gaze and see the reflections shift. Tap several times while she thinks to see her wink, raise an eyebrow, roll her eyes and briefly close them. These animations run locally without extra calls to the model.
 
 Choose **Read aloud from here** to replay a reply with its expression when the conversation still contains that information.
-
-<table>
-<tr>
-<td align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="155" alt="Mood Pulse in Presence mode"></a><br><strong>Presence</strong></td>
-<td align="center"><a href="images/HAL%20MOOD.png"><img src="images/HAL%20MOOD.png" width="155" alt="Mood Pulse in HAL mode"></a><br><strong>HAL</strong></td>
-<td align="center"><a href="images/moodpulse%20iris.png"><img src="images/moodpulse%20iris.png" width="155" alt="Mood Pulse in Iris mode"></a><br><strong>Iris</strong></td>
-<td align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="155" alt="Aether’s portrait in Vision mode"></a><br><strong>Vision</strong></td>
-</tr>
-</table>
-
-<details>
-<summary><strong>More Mood Pulse expressions and the Vision workspace</strong></summary>
 
 <table>
 <tr>
@@ -155,12 +184,14 @@ Choose **Read aloud from here** to replay a reply with its expression when the c
 
 ## An adventure at your table
 
-In **RPG mode**, the assistant becomes your game master. Create a character, roll dice and resume saved games. Discover **Les Trois Coups de la montagne**, the included French-language adventure, or import another scenario as a ZIP.
+Three knocks sound beneath the village square. What do you do?
 
-[![RPG adventure picker with adventures and saved games](images/RPG%20CHOSE%20A%20ADVENTURE.png)](images/RPG%20CHOSE%20A%20ADVENTURE.png)
+Open **RPG** at startup to play *Les Trois Coups de la montagne*, the included French adventure. Aether guides character creation, dice rolls and the story. Save your progress or import your own scenario.
 
 <details>
-<summary><strong>Free adventures to adapt · Français / English</strong></summary>
+<summary><strong>Choose an adventure or import a scenario · Français / English</strong></summary>
+
+[![RPG adventure picker with adventures and saved games](images/RPG%20CHOSE%20A%20ADVENTURE.png)](images/RPG%20CHOSE%20A%20ADVENTURE.png)
 
 **Français**
 
