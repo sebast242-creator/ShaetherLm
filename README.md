@@ -11,12 +11,12 @@ Work with local or cloud models, pick up a project where you left off, or let Ae
 <table>
 <tr>
 <td rowspan="2" width="50%" align="center" valign="middle"><a href="images/NEW%20WORKSPACE.1.6.png"><img src="images/NEW%20WORKSPACE.1.6.png" width="460" alt="ShaetherLm workspace with the conversation library and Mood Pulse in Vision mode"></a><br><strong>ShaetherLm workspace</strong> · <a href="images/NEW%20WORKSPACE.1.6.png">Enlarge ↗</a></td>
-<td width="25%" align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="123" alt="Mood Pulse in Presence mode"></a><br><strong>Presence</strong></td>
-<td width="25%" align="center"><a href="images/HAL%20MOOD.png"><img src="images/HAL%20MOOD.png" width="123" alt="Mood Pulse in HAL mode"></a><br><strong>HAL</strong></td>
+<td width="25%" align="center"><a href="images/moodpulse%20thinking.png"><img src="images/moodpulse%20thinking.png" width="111" alt="Mood Pulse in Presence mode"></a><br><strong>Presence</strong></td>
+<td width="25%" align="center"><a href="images/HAL%20MOOD.png"><img src="images/HAL%20MOOD.png" width="111" alt="Mood Pulse in HAL mode"></a><br><strong>HAL</strong></td>
 </tr>
 <tr>
-<td width="25%" align="center"><a href="images/moodpulse%20iris.png"><img src="images/moodpulse%20iris.png" width="123" alt="Mood Pulse in Iris mode"></a><br><strong>Iris</strong></td>
-<td width="25%" align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="123" alt="Aether’s portrait in Vision mode"></a><br><strong>Vision</strong></td>
+<td width="25%" align="center"><a href="images/moodpulse%20iris.png"><img src="images/moodpulse%20iris.png" width="111" alt="Mood Pulse in Iris mode"></a><br><strong>Iris</strong></td>
+<td width="25%" align="center"><a href="images/moodpulse%20vision.png"><img src="images/moodpulse%20vision.png" width="111" alt="Aether’s portrait in Vision mode"></a><br><strong>Vision</strong></td>
 </tr>
 </table>
 
