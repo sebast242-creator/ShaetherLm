@@ -4,15 +4,20 @@
 
 ## English
 
-**ShaetherLm 1.7.0 — Work, create, and play with AI on Windows**
+**ShaetherLm 1.8.0 — Work, create, and play with AI on Windows**
 
 ShaetherLm is a free, multilingual AI workspace for Windows. Run a model on your PC or connect to a cloud service. Analyze documents, delegate multi-step tasks, or play a solo tabletop RPG.
 
-**[Download ShaetherLm 1.7.0 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm.1.7.0.exe)**
+**[Download ShaetherLm 1.8.0 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe)**
 
 Ask the agent to compare two PDFs. From the same reply, explore a short executive summary in one branch and a detailed comparison in another. Reopen either conversation later in **Sessions**.
 
-### What's new in 1.7.0
+### What's new in 1.8.0
+
+- **Agent Desktop** - Agent-Venus Vision can inspect selected windows locally. Choose View only or Control; click, scroll, drag or type, and press F8 to stop control.
+- **Agent, Memory and Display** - Updated controls and Desktop setup.
+
+### Earlier improvements
 
 - **Faster, lighter workspace** — Modular desktop code, smoother long conversations and on-demand loading of voice, PDFs and equations.
 - **Vision 2.1** — A more natural gaze follows typing and pauses, with new expressions and transitions that yield to listening, speech and agent activity.
@@ -28,10 +33,10 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 ### AI engines
 
 - ⚙️ **Switch between AI engines** — Run models locally with Strata, Ollama, or BeeLlama. Use Ollama’s cloud models or connect OpenAI, Anthropic, and other compatible APIs with your own key. Switch engines from within the app.
-- **Qwen4 on Windows** — Choose [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) for lower memory use, [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) for a balance, or [UD-Q6_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q6-Loop-Strata-for-Windows) for the highest quantization precision of the three. All three optional Abliterated Loop kits v1.3 use **Strata 0.2.42**, Control **0.1.94** and the q4-lite CUDA 13 engine **0.1.94**. IQ4 defaults to Loop ×3; Q5 and Q6 default to ×2. Native T1 enforces `--spec 2` minimum; IQ4 uses automatic layer-major, while Q5/Q6 retain `STRATA_PREFILL_LAYER_MAJOR=0`. T2 uses `--prefill auto`; T3 is unchanged. [Get the Vision kit on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0). The app is a separate download; the kits fetch the model weights during setup.
+- **Qwen4 on Windows** — Choose [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) for lower memory use, [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) for a balance, or [UD-Q6_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q6-Loop-Strata-for-Windows) for the highest quantization precision of the three. All three optional Abliterated Loop kits v1.3 use **Strata 0.2.45**, Control **0.1.97** and the q4-lite CUDA 13 engine **0.1.97**. IQ4 defaults to Loop ×3; Q5 and Q6 default to ×2. Native T1 enforces `--spec 2` minimum; IQ4 uses automatic layer-major, while Q5/Q6 retain `STRATA_PREFILL_LAYER_MAJOR=0`. T1 and T2 use `--prefill auto`; T3 is unchanged. Q6 now starts at 32,768 tokens. [Get the Qwen4 kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0). The app is a separate download; the kits fetch the model weights during setup.
 - **Strata Console** — Open **Memory → Engine diagnostics → Console Strata** to see prompt reading and generation progress, the loaded Loop setting, VRAM and RAM use, loaded experts, disk throughput, and the last five requests. If Strata disconnects, the console keeps the last readings visible, marks them as out of date, and retries automatically. [See the console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
-- **Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0** — Run text, coding tools and image analysis locally with Strata 0.2.44. The Vision kit starts at 65,536 tokens on port 8200 and uses a BF16 projector on the CPU. It runs without Loop or desktop control. A fresh install needs 115 GiB free on SSD. Already have the text kit? Run `REUSE-TEXT-KIT.cmd` in the new Vision folder to share weights. The local conversion of [bartowski’s GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) requantizes twelve expert tensors to Q8_0 with some loss of precision. [Get the Vision kit](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0) · [Installation guide](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
+- **Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0** — Run text, coding tools and image analysis locally with Strata 0.2.45. The Vision kit starts at 65,536 tokens on port 8200 and uses a BF16 projector on the CPU. The standalone kit runs without Loop. ShaetherLm 1.8.0 adds local Agent Desktop for this Vision model. A fresh install needs 115 GiB free on SSD. Already have the text kit? Run `REUSE-TEXT-KIT.cmd` in the new Vision folder to share weights. The local conversion of [bartowski’s GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) requantizes twelve expert tensors to Q8_0 with some loss of precision. [Get the Vision kit](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0) · [Installation guide](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
 
 ### Agent, tools, and documents
 
@@ -69,15 +74,20 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 
 ## Français
 
-**ShaetherLm 1.7.0 — Travaillez, créez et jouez avec l’IA sur Windows**
+**ShaetherLm 1.8.0 — Travaillez, créez et jouez avec l’IA sur Windows**
 
 ShaetherLm est un espace de travail IA gratuit et multilingue pour Windows. Faites tourner un modèle sur votre PC ou connectez un service cloud. Analysez des documents, confiez des tâches en plusieurs étapes à un agent ou jouez à un jeu de rôle sur table en solo.
 
-**[Télécharger ShaetherLm 1.7.0 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm.1.7.0.exe)**
+**[Télécharger ShaetherLm 1.8.0 pour Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe)**
 
 Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez une synthèse en quelques lignes dans une branche et une comparaison détaillée dans une autre. Retrouvez les deux conversations dans **Sessions**.
 
-### Nouveautés de la 1.7.0
+### Nouveautés de la 1.8.0
+
+- **Agent Desktop** - Agent-Venus Vision analyse les fenêtres sélectionnées en local. Choisissez View only ou Control ; cliquez, faites défiler, saisissez du texte. F8 stoppe le contrôle.
+- **Agent, Memory et Display** - Réglages actualisés.
+
+### Améliorations précédentes
 
 - **Espace de travail plus fluide** — Code modularisé, historiques longs plus réactifs et chargement à la demande de la voix, des PDF et des équations.
 - **Vision 2.1** — Le regard accompagne la frappe et les hésitations, avec de nouvelles expressions et des transitions interrompues par l'écoute, la parole ou l'activité de l'agent.
@@ -93,10 +103,10 @@ Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez 
 ### Moteurs IA
 
 - ⚙️ **Moteurs interchangeables** — Faites tourner vos modèles en local avec Strata, Ollama ou BeeLlama. Utilisez les modèles cloud d’Ollama ou connectez OpenAI, Anthropic et d’autres API compatibles avec votre clé. Changez de moteur depuis l’application.
-- **Qwen4 sous Windows** — Choisissez [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) pour économiser de la mémoire, [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) pour un compromis, ou [UD-Q6_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q6-Loop-Strata-for-Windows) pour la quantification la plus précise des trois. Les trois kits optionnels Abliterated Loop v1.3 utilisent **Strata 0.2.42**, Control **0.1.94** et le moteur q4-lite CUDA 13 **0.1.94**. IQ4 utilise le Loop ×3 par défaut, Q5 et Q6 le ×2. En T1 natif, `--spec 2` au minimum ; Layer-major automatique pour IQ4, `STRATA_PREFILL_LAYER_MAJOR=0` conservé pour Q5/Q6. T2 utilise `--prefill auto` ; T3 reste inchangé. [Retrouvez les kits sur GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0). L’application se télécharge séparément ; les kits récupèrent les poids pendant l’installation.
+- **Qwen4 sous Windows** — Choisissez [UD-IQ4_XS](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) pour économiser de la mémoire, [UD-Q5_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q5-Loop-Strata-for-Windows) pour un compromis, ou [UD-Q6_K_XL](https://github.com/sebast242-creator/Qwen4-35B-Abliterated-Q6-Loop-Strata-for-Windows) pour la quantification la plus précise des trois. Les trois kits optionnels Abliterated Loop v1.3 utilisent **Strata 0.2.45**, Control **0.1.97** et le moteur q4-lite CUDA 13 **0.1.97**. IQ4 utilise le Loop ×3 par défaut, Q5 et Q6 le ×2. En T1 natif, `--spec 2` au minimum ; Layer-major automatique pour IQ4, `STRATA_PREFILL_LAYER_MAJOR=0` conservé pour Q5/Q6. T1 et T2 utilisent `--prefill auto` ; T3 reste inchangé. Le Q6 démarre désormais à 32 768 tokens. [Retrouvez les kits sur GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0). L’application se télécharge séparément ; les kits récupèrent les poids pendant l’installation.
 - **Console Strata** — Ouvrez **Memory → Engine diagnostics → Console Strata** pour suivre la lecture du prompt et la génération, le réglage Loop chargé, l’utilisation de la VRAM et de la RAM, les experts chargés, le débit disque et les cinq dernières requêtes. En cas de coupure, la console conserve les dernières mesures, indique qu’elles ne sont plus à jour et tente de se reconnecter automatiquement. [Voir la console](https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/EngineDiagConsole%20ON.png).
 
-- **Agent-Venus 35BA3B Q5_K_M · Kit Windows v1.0** — Le kit Vision permet de travailler en local avec Strata 0.2.44 sur du texte, du code et des images. Le profil démarre à 65 536 tokens sur le port 8200. Le projecteur BF16 utilise le processeur. Le kit fonctionne sans Loop ni contrôle du bureau. Prévoyez 115 Gio libres sur SSD pour une installation complète. Si le kit Texte est déjà installé, lancez `REUSE-TEXT-KIT.cmd` dans le nouveau dossier Vision pour partager les poids. La conversion locale du [GGUF de bartowski](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) requantifie douze tenseurs d’experts en Q8_0 avec une légère perte de précision. [Télécharger le kit Vision](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0) · [Guide d’installation](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
+- **Agent-Venus 35BA3B Q5_K_M · Kit Windows v1.0** — Le kit Vision permet de travailler en local avec Strata 0.2.45 sur du texte, du code et des images. Le profil démarre à 65 536 tokens sur le port 8200. Le projecteur BF16 utilise le processeur. Le serveur fonctionne sans Loop. ShaetherLm 1.8.0 permet le pilotage des fenêtres avec Agent Desktop pour ce modèle Vision. Prévoyez 115 Gio libres sur SSD pour une installation complète. Si le kit Texte est déjà installé, lancez `REUSE-TEXT-KIT.cmd` dans le nouveau dossier Vision pour partager les poids. La conversion locale du [GGUF de bartowski](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) requantifie douze tenseurs d’experts en Q8_0 avec une légère perte de précision. [Télécharger le kit Vision](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0) · [Guide d’installation](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
 
 ### Agent, outils et documents
 
