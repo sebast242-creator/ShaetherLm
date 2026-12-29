@@ -31,7 +31,7 @@ In 1.8.0, ask the assistant to read a window, scroll through a page in Firefox, 
 
 | Choose what the agent can do | Choose which windows it can use |
 |:---:|:---:|
-| [![Agent settings](images/agent%20settings.png)](images/agent%20settings.png) | [![Agent Desktop window picker with View only and Control](images/agent%20desktop.png)](images/agent%20desktop.png) |
+| [![Agent settings](images/agent%20settings.png)](images/agent%20settings.png) | [<img src="images/agent%20desktop.png" width="471" alt="Agent Desktop window picker with View only and Control">](images/agent%20desktop.png) |
 
 **View only** allows observation. **Control** also allows clicks, scrolling and keyboard input. ShaetherLm and its Strata Console stay view only. Screenshots are analyzed locally. Stay at the computer while the agent works. **F8** cannot undo an action already sent.
 
