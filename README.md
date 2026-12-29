@@ -2,32 +2,38 @@
 
 # ShaetherLm
 
-**Your AI workspace for Windows · Work, create, play**
+**A free, multilingual AI workspace for Windows**
 
-Chat with a local or cloud model, give an agent a task, and pick up where you left off. Documents, web research, voice and memory come together in one free, multilingual desktop app.
+Chat with local or cloud models, work on files, and keep your projects organized across sessions. With **Agent Desktop**, a local model can also see and use the Windows apps you choose.
 
-**[Download 1.7.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm.1.7.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+**[Download 1.8.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm.1.8.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes](https://github.com/sebast242-creator/ShaetherLm/releases/latest) · [User guides](#user-guides)
+
+[Try Agent Desktop](#agent-desktop) · [Choose a model](#choose-where-your-model-runs) · [Explore all features in English or French](Description%20ShaetherLM%20EN%20FR.md)
 
 </div>
 
 [![ShaetherLm workspace with message capsules, Mood Pulse in Vision mode and the conversation library](images/NEW%20WORKSPACE.1.6.png)](images/NEW%20WORKSPACE.1.6.png)
 
-## What's new in 1.7.0
+## Agent Desktop
 
-- **Faster, lighter workspace** — Modular desktop code, smoother long conversations and on-demand loading of voice, PDFs and equations.
-- **Vision 2.1** — A more natural gaze follows typing and pauses, with new expressions and transitions that yield to listening, speech and agent activity.
-- **Agent and memory controls** — Repeated tool-cycle protection, configurable long-command handling, and independent A/B/C long-term memory profiles.
-- **More flexible Strata** — Start and stop servers from Settings, switch models, see reasoning effort in the console, and configure context up to 512,000 tokens where supported.
+In 1.8.0, ask the assistant to read a window, scroll through a page in Firefox, or type into an editor. You choose which windows it can see and which it can control.
 
-[Explore all ShaetherLm features · English / Français](https://github.com/sebast242-creator/ShaetherLm/blob/main/Description%20ShaetherLM%20EN%20FR.md)
+**Agent Desktop requires the [Agent-Venus Q5_K_M Vision kit](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) running locally with Strata.** You can use the rest of ShaetherLm with other supported models.
 
-### Strata Console
+1. In **Settings → Connection**, select the kit folder and Vision profile. Enable **Read images**, start Strata on port `8200` and wait for **Strata ready**.
+2. Open a blank Notepad document. In **Agent → Agent Desktop**, select only Notepad with **Control**, then click **Enable Desktop**. The Agent indicator turns orange.
+3. Try the two requests below. Watch the window and press **F8** to stop Desktop control.
 
-Open **Memory → Engine diagnostics → Console Strata** to follow prompt processing and generation, check the Loop setting, monitor hardware usage and review the last five requests. If Strata disconnects, the console marks the last readings as out of date and retries automatically.
+| Try it | Ask your assistant |
+|---|---|
+| Observe | “Is the Notepad document empty? Don’t click or type.” |
+| Act and check | “Type ‘Hello from ShaetherLm’ on one line. Check the result and leave the document open without saving.” |
 
-<a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
+| Choose what the agent can do | Choose which windows it can use |
+|:---:|:---:|
+| [![Agent settings](images/agent%20settings.png)](images/agent%20settings.png) | [![Agent Desktop window picker with View only and Control](images/agent%20desktop.png)](images/agent%20desktop.png) |
 
-*[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
+**View only** allows observation. **Control** also allows clicks, scrolling and keyboard input. ShaetherLm and its Strata Console stay view only. Screenshots are analyzed locally. Stay at the computer while the agent works. **F8** cannot undo an action already sent.
 
 ## Get started
 
@@ -41,21 +47,27 @@ Open **Memory → Engine diagnostics → Console Strata** to follow prompt proce
 
 | Engine or service | What it offers |
 | --- | --- |
-| **Strata** | Local inference using GPU memory, system RAM and SSD, with optional [Qwen4 Abliterated Loop kits](#optional-windows-kits--qwen4-35b-abliterated-loop). |
+| **Strata** | Run models locally using GPU memory, system RAM and SSD. [Browse Windows kits](#optional-windows-kits). |
 | **Ollama / BeeLlama** | Connect to a local model server. Ollama also provides cloud models with the appropriate account. |
 | **OpenAI / Anthropic / compatible APIs** | Connect to a hosted model or compatible endpoint. OpenAI supports an API key or sign-in with an eligible ChatGPT account. |
 
 Model availability and tool support depend on your chosen backend and model. Online services may require an account, API key or subscription.
 
-## Optional Windows kits · Qwen4 35B Abliterated Loop
+### Optional Windows kits
 
-Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with **Strata 0.2.42** (Control and q4-lite CUDA 13 engine 0.1.94). The kits are separate from the app.
+| Kit | What to use it for |
+|---|---|
+| [Agent-Venus Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis, coding and Agent Desktop. [Download Vision ZIP](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.0.zip) |
+| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) | Compare IQ4_XS, Q5_K_XL and Q6_K_XL with different Loop settings. [Benchmarks and downloads](https://github.com/sebast242-creator/ShaetherLm/releases/latest#user-content-qwen4-kits) |
+| [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/latest/download/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip) | Text-only inference through the compatible API. |
 
-**[Compare performance and download a Windows kit →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0#user-content-qwen4-kits)**
+### Strata Console
 
-**Agent-Venus 35BA3B Q5_K_M · Windows Kit v1.0** — Run text, coding tools and image analysis locally with Strata 0.2.44. The Vision kit starts at 65,536 tokens on port 8200 and uses a BF16 projector on the CPU. It runs without Loop or desktop control. A fresh install needs 115 GiB free on SSD. Already have the text kit? Run `REUSE-TEXT-KIT.cmd` in the new Vision folder to share weights. The local conversion of [bartowski’s GGUF](https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF) requantizes twelve expert tensors to Q8_0 with some loss of precision. [Get the Vision kit](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0) · [Installation guide](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows)
+Open **Memory → Engine diagnostics → Console Strata** to follow prompt processing and generation, check the Loop setting, monitor hardware usage and review the last five requests. If Strata disconnects, the console marks the last readings as out of date and retries automatically.
 
-**Meta Muse-Glimmer 1.5 30B GSQ-RCO IQ3_S** — [Windows kit v1.0](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
+<a href="images/EngineDiagConsole%20ON.png"><img src="images/EngineDiagConsole%20ON.png" width="560" alt="Strata Console showing live prompt reading, Loop T=3 and the five most recent requests, next to Memory"></a>
+
+*[Strata Console · Click to enlarge](images/EngineDiagConsole%20ON.png)*
 
 ## Work with your assistant
 
@@ -63,7 +75,7 @@ Choose **IQ4_XS**, **Q5_K_XL** or **Q6_K_XL** for local inference with **Strata 
 - **Delegate with Agent mode.** Give the assistant a goal and let it work through several steps. Send a clarification while it works, or use **STOP** to request an interruption.
 - **Work with files and documents.** Search and edit workspace files, read PDFs by page or section, inspect Word and Excel documents, create PDFs and apply targeted patches. Run Python or approved commands through the app’s execution controls.
 - **Research on the web.** Choose DuckDuckGo, Brave or Ollama Web. Video transcription depends on the source. A companion utility supports YouTube and Odysee.
-- **Speak, listen and show an image.** Use Groq Whisper for dictation, compatible Groq vision models for image analysis and Microsoft Edge TTS for speech. Follow the text, pause and resume playback.
+- **Speak, listen and show an image.** Use Agent-Venus Vision locally for images, or configure optional online services for image analysis, dictation and speech.
 - **Reuse methods and workflows.** Activate skills for a task or connect an optional n8n instance to trigger workflows you authorize.
 - **Set a reminder for the agent.** For example, schedule “Check the build log and summarize any errors” every 30 minutes. If the agent is still working at the 30-minute mark, Gong tries again at 60 minutes. Click the amber indicator on **Send** to check the countdown, restart the timer or cancel it.
 
@@ -76,7 +88,7 @@ Large tool outputs are saved in the Workspace while concise excerpts stay in the
 
 ![Aether working through a task in Agent mode](images/Aether%20working.png)
 
-[Assistant settings](images/settings%20assistant.png) · [Skills](images/settings%20skills.png) · [Services](images/settings%20services.png) · [n8n](images/settings%20n8n.png)
+[Display](images/Display.png) · [Assistant settings](images/settings%20assistant.png) · [Skills](images/settings%20skills.png) · [Services](images/settings%20services.png) · [n8n](images/settings%20n8n.png)
 
 </details>
 
@@ -103,7 +115,7 @@ Long-term memory is off by default for new profiles. ShaetherLm remembers your c
 | --- | --- |
 | [![Startup memory and session picker](images/memory%20at%20startup.png)](images/memory%20at%20startup.png) | [![Long-term memory with sources and editing controls](images/long%20term%20memory.png)](images/long%20term%20memory.png) |
 
-[Memory settings](images/settings%20memory.png)
+[Memory settings](images/memory.png)
 
 </details>
 
@@ -166,9 +178,9 @@ Prepare a ZIP containing `joueur.md`, `histoire.md`, `regles.md` and `carnet.md`
 
 ## User guides
 
-**[English guide · PDF](ShaetherLm_V1.7.0_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.7.0_Guide_FR.pdf)** · [Interface screenshots](images/)
+**[English guide · PDF](ShaetherLm_V1.8.0_Guide_EN.pdf)** · **[Guide français · PDF](ShaetherLm_V1.8.0_Guide_FR.pdf)** · [Interface screenshots](images/)
 
-Illustrated user guides for ShaetherLm 1.7.0.
+The illustrated guides are also built into the app. See pages 10–11 for Agent Desktop.
 
 ## Privacy and control
 
