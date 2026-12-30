@@ -14,7 +14,7 @@ Ask the agent to compare two PDFs. From the same reply, explore a short executiv
 
 ### What's new in 1.8.0
 
-- **Agent Desktop** - Agent-Venus Vision can inspect selected windows locally. Choose View only or Control; click, scroll, drag or type, and press F8 to stop control.
+- **Agent Desktop** - Agent-Venus Vision can inspect selected windows locally. Choose View only or Control; click, scroll, drag or type, and click Stop to stop control.
 - **Agent, Memory and Display** - Updated controls and Desktop setup.
 
 ### Earlier improvements
@@ -84,7 +84,7 @@ Demandez à l’agent de comparer deux PDF. À partir de sa réponse, préparez 
 
 ### Nouveautés de la 1.8.0
 
-- **Agent Desktop** - Agent-Venus Vision analyse les fenêtres sélectionnées en local. Choisissez View only ou Control ; cliquez, faites défiler, saisissez du texte. F8 stoppe le contrôle.
+- **Agent Desktop** - Agent-Venus Vision analyse les fenêtres sélectionnées en local. Choisissez View only ou Control ; cliquez, faites défiler, saisissez du texte. Le bouton Stop met fin au contrôle.
 - **Agent, Memory et Display** - Réglages actualisés.
 
 ### Améliorations précédentes
