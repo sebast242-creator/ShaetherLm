@@ -63,7 +63,7 @@ Open **Memory → Engine diagnostics → Console Strata** to follow prompt proce
 
 ## Agent Desktop
 
-Give Aether a window to inspect, then ask it to scroll through a page in Firefox or type into an editor. Choose **View only** or **Control** for each window. Press **F8** to stop control.
+Give Aether a window to inspect, then ask it to scroll through a page in Firefox or type into an editor. Choose **View only** or **Control** for each window. Click **Stop** to stop control.
 
 **Agent Desktop requires the [Agent-Venus 35BA3B Q5_K_M Vision kit](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) running locally with Strata.** You can use the rest of ShaetherLm with other supported models.
 
@@ -72,7 +72,7 @@ Give Aether a window to inspect, then ask it to scroll through a page in Firefox
 
 1. In **Settings → Connection**, select the kit folder and Vision profile. Enable **Read images**, start Strata on port `8200` and wait for **Strata ready**.
 2. Open a blank Notepad document. In **Agent → Agent Desktop**, select only Notepad with **Control**, then click **Enable Desktop**. The Agent indicator turns orange.
-3. Try the two requests below. Watch the window and press **F8** to stop Desktop control.
+3. Try the two requests below. Watch the window and click **Stop** to stop Desktop control.
 
 | Try it | Ask your assistant |
 |---|---|
@@ -83,7 +83,7 @@ Give Aether a window to inspect, then ask it to scroll through a page in Firefox
 |:---:|:---:|
 | [![Agent settings](images/agent%20settings.png)](images/agent%20settings.png) | [<img src="images/agent%20desktop.png" width="471" alt="Agent Desktop window picker with View only and Control">](images/agent%20desktop.png) |
 
-**View only** allows observation. **Control** also allows clicks, scrolling and keyboard input. ShaetherLm and its Strata Console stay view only. Screenshots are analyzed locally. Stay at the computer while the agent works. **F8** cannot undo an action already sent.
+**View only** allows observation. **Control** also allows clicks, scrolling and keyboard input. ShaetherLm and its Strata Console stay view only. Screenshots are analyzed locally. Stay at the computer while the agent works. **Stop** cannot undo an action already sent.
 
 </details>
 
