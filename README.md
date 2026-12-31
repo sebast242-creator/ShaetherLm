@@ -65,6 +65,12 @@ Open **Memory → Engine diagnostics → Console Strata** to follow prompt proce
 
 Give Aether a window to inspect, then ask it to scroll through a page in Firefox or type into an editor. Choose **View only** or **Control** for each window. Click **Stop** to stop control.
 
+<p align="center">
+  <a href="https://sebast242-shaetherlm.static.hf.space/#new"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/agent-desktop-demo.gif" width="720" alt="Agent Desktop simulation showing precise clicks, drag and drop, scrolling and text entry"></a><br>
+  <a href="https://sebast242-shaetherlm.static.hf.space/#new"><strong>Explore the interactive demo on Hugging Face</strong></a><br>
+  One real Vénus Lab run · <strong>98.9/100</strong> · 12/12 tasks passed · 0 errors · 0.8 px mean aiming error
+</p>
+
 **Agent Desktop requires the [Agent-Venus 35BA3B Q5_K_M Vision kit](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) running locally with Strata.** You can use the rest of ShaetherLm with other supported models.
 
 <details>
