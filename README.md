@@ -42,8 +42,8 @@ Model availability and tool support depend on your chosen backend and model. Onl
 
 | Kit | What it offers |
 | --- | --- |
-| [Agent-Venus 35BA3B Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis and Agent Desktop · Strata 0.2.47. [Vision ZIP v1.1](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.1.zip) |
-| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits) | IQ4_XS, Q5_K_XL or Q6_K_XL (kits v1.4 · Strata 0.2.47). [Compare reading and generation speeds](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-benchmarks). |
+| [Agent-Venus 35BA3B Q5_K_M Vision](https://github.com/sebast242-creator/Agent-Venus-35BA3B-Q5-K-M-Strata-for-Windows) | Local image analysis and Agent Desktop · **Strata 0.2.49**. [Vision ZIP v1.3](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Agent-Venus-35BA3B-Q5_K_M_VISION_Windows_Kit_v1.3.zip) |
+| [Qwen4 35B Abliterated Loop](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits) | IQ4_XS v1.5, Q5_K_XL v1.6 or Q6_K_XL v1.5 (**Strata 0.2.49**). [Compare reading and generation speeds](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-benchmarks). |
 | [Muse-Glimmer 1.5 30B IQ3_S](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.1.zip) | Text-only inference through the compatible API (kit v1.1 · Strata 0.2.47). |
 
 [Downloads, checksums and hardware requirements](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0#user-content-qwen4-kits)
