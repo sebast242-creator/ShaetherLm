@@ -6,7 +6,9 @@
 
 Work with local or cloud models, pick up a project where you left off, or let Aether run a tabletop adventure.
 
-**[Download 1.8.0 · Portable EXE ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe)** · **[Microsoft Store](https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS)** · [Release notes & kits](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0) · [User guides](#user-guides)
+<a href="https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe"><img src="https://img.shields.io/badge/Download_1.8.0-Portable_EXE-43d9bb?style=for-the-badge&amp;labelColor=13253A" height="38" alt="Download ShaetherLm 1.8.0 portable EXE"></a>&nbsp;&nbsp;<a href="https://apps.microsoft.com/store/detail/9N9F1X8LKFG0?cid=DevShareMCLPCS"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="38" alt="Get ShaetherLm from the Microsoft Store"></a>
+
+[Release notes & kits](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0) · [User guides](#user-guides)
 
 <a href="images/NEW%20WORKSPACE.1.6.png"><img src="images/NEW%20WORKSPACE.1.6.png" width="700" alt="ShaetherLm workspace with the conversation library and Mood Pulse in Vision mode"></a><br>
 <strong>ShaetherLm workspace</strong> · <a href="images/NEW%20WORKSPACE.1.6.png">Enlarge ↗</a>
